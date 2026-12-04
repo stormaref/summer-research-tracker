@@ -33,7 +33,9 @@
         "label": "Groups"
       }
     ],
-    "eligibility": "For MSc and PhD students worldwide with relevant academic experience."
+    "eligibility": "For MSc and PhD students worldwide with relevant academic experience.",
+    "category": "Research internships",
+    "researchArea": "Trustworthy ML, learning theory, formal verification"
   },
   {
     "id": "P02",
@@ -41,7 +43,7 @@
     "fullName": "RIKEN R-CCS International HPC Internship",
     "label": "International HPC internship",
     "country": "Japan",
-    "city": "Tokyo (AI teams); other RIKEN sites",
+    "city": "Tokyo (AI teams) and other RIKEN sites",
     "type": "Research internship",
     "sourceGroup": "Published routes",
     "fit": "Tokyo teams cover reasoning models, agentic AI and foundation-model infrastructure.",
@@ -73,7 +75,9 @@
         "label": "Yokota team"
       }
     ],
-    "eligibility": "For doctoral students in computational science enrolled outside Japan throughout the internship."
+    "eligibility": "For doctoral students in computational science enrolled outside Japan throughout the internship.",
+    "category": "Research internships",
+    "researchArea": "Foundation models, reasoning, agentic AI"
   },
   {
     "id": "P03",
@@ -105,7 +109,9 @@
         "label": "Leadership / university"
       }
     ],
-    "eligibility": "For enrolled MSc and PhD students with home-supervisor permission and a collaborating host."
+    "eligibility": "For enrolled MSc and PhD students with home-supervisor permission and a collaborating host.",
+    "category": "Research visits",
+    "researchArea": "Weak supervision, label noise, statistical learning"
   },
   {
     "id": "P04",
@@ -137,7 +143,9 @@
         "label": "Ruhr cooperation"
       }
     ],
-    "eligibility": "PhD students worldwide may apply. The central scheme excludes MPI-IS."
+    "eligibility": "PhD students worldwide may apply. The central scheme excludes MPI-IS.",
+    "category": "Research internships",
+    "researchArea": "Machine learning, theoretical CS, algorithms, security"
   },
   {
     "id": "P05",
@@ -165,7 +173,9 @@
         "label": "Research role"
       }
     ],
-    "eligibility": "For enrolled doctoral candidates. Technical and publication requirements vary by role."
+    "eligibility": "For enrolled doctoral candidates. Technical and publication requirements vary by role.",
+    "category": "Research internships",
+    "researchArea": "Deep generative models, multimodal learning"
   },
   {
     "id": "P06",
@@ -197,7 +207,9 @@
         "label": "University partnership"
       }
     ],
-    "eligibility": "For foreign PhD students. The host and home adviser develop a joint proposal."
+    "eligibility": "For foreign PhD students. The host and home adviser develop a joint proposal.",
+    "category": "Research visits",
+    "researchArea": "Computational learning theory, online learning, algorithms"
   },
   {
     "id": "P07",
@@ -229,7 +241,9 @@
         "label": "University appointment"
       }
     ],
-    "eligibility": "Current PhD students can apply with a materials or AI research host."
+    "eligibility": "Current PhD students can apply with a materials or AI research host.",
+    "category": "Research internships",
+    "researchArea": "Bayesian optimization, materials informatics"
   },
   {
     "id": "P08",
@@ -257,7 +271,9 @@
         "label": "Due diligence"
       }
     ],
-    "eligibility": "External doctoral students need a host, funding and institutional approval."
+    "eligibility": "External doctoral students need a host, funding and institutional approval.",
+    "category": "Research visits",
+    "researchArea": "Learning theory, optimization, robust ML"
   },
   {
     "id": "P09",
@@ -285,7 +301,9 @@
         "label": "Summer FAQ / sanctions"
       }
     ],
-    "eligibility": "Current doctoral students need an Aalto academic host and an agreed budget."
+    "eligibility": "Current doctoral students need an Aalto academic host and an agreed budget.",
+    "category": "Research visits",
+    "researchArea": "Theoretical ML, probabilistic learning, optimization"
   },
   {
     "id": "P10",
@@ -321,7 +339,9 @@
         "label": "How to apply"
       }
     ],
-    "eligibility": "Only selected projects accept PhD students. Check the 2027 project description."
+    "eligibility": "Only selected projects accept PhD students. Check the 2027 project description.",
+    "category": "Research internships",
+    "researchArea": "AI and machine learning (project-dependent)"
   },
   {
     "id": "P11",
@@ -349,7 +369,9 @@
         "label": "2027 call"
       }
     ],
-    "eligibility": "Doctoral students from eligible developing countries need a thesis plan and co-supervisors."
+    "eligibility": "Doctoral students from eligible developing countries need a thesis plan and co-supervisors.",
+    "category": "Research visits",
+    "researchArea": "Statistical learning, mathematical physics"
   },
   {
     "id": "P12",
@@ -357,7 +379,7 @@
     "fullName": "ICTP TRIL fellowship",
     "label": "Research fellowship / visit",
     "country": "Italy",
-    "city": "Host city varies; coordinator Trieste",
+    "city": "Host city varies (coordinated from Trieste)",
     "type": "Research fellowship / visit",
     "sourceGroup": "Published routes",
     "fit": "Computational science, mathematical or statistical ML if host fits",
@@ -373,7 +395,9 @@
         "label": "TRIL rules"
       }
     ],
-    "eligibility": "Applicants from eligible developing countries need at least a master’s degree and a suitable Italian host."
+    "eligibility": "Applicants from eligible developing countries need at least a master’s degree and a suitable Italian host.",
+    "category": "Research visits",
+    "researchArea": "Computational science, mathematical and statistical ML"
   },
   {
     "id": "P13",
@@ -405,7 +429,9 @@
         "label": "University partner"
       }
     ],
-    "eligibility": "Worldwide doctoral applicants are eligible. Travel support uses a separate application."
+    "eligibility": "Worldwide doctoral applicants are eligible. Travel support uses a separate application.",
+    "category": "Workshops & forums",
+    "researchArea": "Mathematics and computer science"
   },
   {
     "id": "P14",
@@ -441,7 +467,9 @@
         "label": "Apply"
       }
     ],
-    "eligibility": "PhD applicants need a relevant programming and optimization background."
+    "eligibility": "PhD applicants need a relevant programming and optimization background.",
+    "category": "Summer schools",
+    "researchArea": "Machine learning and optimization for energy systems"
   },
   {
     "id": "C01",
@@ -469,7 +497,9 @@
         "label": "University appointments"
       }
     ],
-    "eligibility": "For sufficiently advanced PhD students at a foreign university. Confirm eligibility with the host."
+    "eligibility": "For sufficiently advanced PhD students at a foreign university. Confirm eligibility with the host.",
+    "category": "Research internships",
+    "researchArea": "Learning theory, online learning, statistics"
   },
   {
     "id": "C02",
@@ -501,7 +531,9 @@
         "label": "Institute partnership"
       }
     ],
-    "eligibility": "For PhD researchers with a strong research background. Funding terms need host confirmation."
+    "eligibility": "For PhD researchers with a strong research background. Funding terms need host confirmation.",
+    "category": "Research visits",
+    "researchArea": "Agent safety, LLM reasoning, multi-agent systems"
   },
   {
     "id": "C03",
@@ -529,7 +561,9 @@
         "label": "Recruitment"
       }
     ],
-    "eligibility": "Graduate researchers need an affiliated supervisor and a funding agreement."
+    "eligibility": "Graduate researchers need an affiliated supervisor and a funding agreement.",
+    "category": "Research internships",
+    "researchArea": "Robust learning, statistical ML, AI agents"
   },
   {
     "id": "C04",
@@ -557,7 +591,9 @@
         "label": "Waterloo guidance"
       }
     ],
-    "eligibility": "Current doctoral students need both supervisors and an available institutional allocation."
+    "eligibility": "Current doctoral students need both supervisors and an available institutional allocation.",
+    "category": "Research visits",
+    "researchArea": "Theoretical CS, machine learning, optimization"
   },
   {
     "id": "C05",
@@ -581,7 +617,9 @@
         "label": "Scientific internships"
       }
     ],
-    "eligibility": "External doctoral applicants can arrange a host-led visit. Pay and housing depend on the offer."
+    "eligibility": "External doctoral applicants can arrange a host-led visit. Pay and housing depend on the offer.",
+    "category": "Research internships",
+    "researchArea": "Learning theory, statistics, optimization"
   },
   {
     "id": "C06",
@@ -605,7 +643,9 @@
         "label": "Cambridge internships"
       }
     ],
-    "eligibility": "The live graduate role sets eligibility and work-permission requirements."
+    "eligibility": "The live graduate role sets eligibility and work-permission requirements.",
+    "category": "Research internships",
+    "researchArea": "Machine learning theory, reasoning, AI agents"
   },
   {
     "id": "C07",
@@ -637,7 +677,9 @@
         "label": "University appointments"
       }
     ],
-    "eligibility": "Graduate students can apply. Financial assistance depends on income and other support."
+    "eligibility": "Graduate students can apply. Financial assistance depends on income and other support.",
+    "category": "Research internships",
+    "researchArea": "Computational neuroscience, NeuroAI"
   },
   {
     "id": "C08",
@@ -665,7 +707,9 @@
         "label": "AI for Maths announcement"
       }
     ],
-    "eligibility": "Invitation, funding and accommodation need organizer confirmation."
+    "eligibility": "Invitation, funding and accommodation need organizer confirmation.",
+    "category": "Workshops & forums",
+    "researchArea": "AI for mathematics, mathematical foundations"
   },
   {
     "id": "W01",
@@ -693,7 +737,9 @@
         "label": "Graduate partnerships"
       }
     ],
-    "eligibility": "Previous calls accepted MSc and PhD students. Check the next edition."
+    "eligibility": "Previous calls accepted MSc and PhD students. Check the next edition.",
+    "category": "Research internships",
+    "researchArea": "Bioinformatics, scientific machine learning"
   },
   {
     "id": "W02",
@@ -721,7 +767,9 @@
         "label": "Prior published guidelines"
       }
     ],
-    "eligibility": "For doctoral students at eligible overseas institutions with home and host support."
+    "eligibility": "For doctoral students at eligible overseas institutions with home and host support.",
+    "category": "Research visits",
+    "researchArea": "Theoretical and reliable machine learning"
   },
   {
     "id": "W03",
@@ -729,7 +777,7 @@
     "fullName": "Taiwan NSTC International Internship Pilot Program",
     "label": "Research internship",
     "country": "Taiwan",
-    "city": "Host city to be announced",
+    "city": "",
     "type": "Research internship",
     "sourceGroup": "Watchlist",
     "fit": "AI / ML projects depend on host list",
@@ -753,7 +801,9 @@
         "label": "FAQ (older terms)"
       }
     ],
-    "eligibility": "The next student call will specify eligible institutions and applicant criteria."
+    "eligibility": "The next student call will specify eligible institutions and applicant criteria.",
+    "category": "Research internships",
+    "researchArea": "AI and machine learning (project-dependent)"
   },
   {
     "id": "W04",
@@ -761,7 +811,7 @@
     "fullName": "NIAR international internships / NCHC",
     "label": "Research internship",
     "country": "Taiwan",
-    "city": "Taiwan host centre to be selected",
+    "city": "",
     "type": "Research internship",
     "sourceGroup": "Watchlist",
     "fit": "High-performance / scientific computing and AI",
@@ -777,15 +827,17 @@
         "label": "2026 programme reference"
       }
     ],
-    "eligibility": "Previous calls accepted foreign PhD students. Check the new call for eligibility."
+    "eligibility": "Previous calls accepted foreign PhD students. Check the new call for eligibility.",
+    "category": "Research internships",
+    "researchArea": "High-performance computing, scientific computing, AI"
   },
   {
     "id": "W05",
     "name": "Eastern European Machine Learning summer school",
     "fullName": "Eastern European Machine Learning summer school",
     "label": "Summer school",
-    "country": "2027 country unannounced",
-    "city": "2027 city unannounced",
+    "country": "",
+    "city": "",
     "type": "Summer school",
     "sourceGroup": "Watchlist",
     "fit": "General and theoretical machine learning",
@@ -805,7 +857,9 @@
         "label": "Eligibility / aid FAQ"
       }
     ],
-    "eligibility": "Previous editions accepted adult applicants worldwide. Check the 2027 call."
+    "eligibility": "Previous editions accepted adult applicants worldwide. Check the 2027 call.",
+    "category": "Summer schools",
+    "researchArea": "General and theoretical machine learning"
   },
   {
     "id": "W06",
@@ -829,7 +883,9 @@
         "label": "2027 event"
       }
     ],
-    "eligibility": "The detailed event call will specify eligibility and support."
+    "eligibility": "The detailed event call will specify eligibility and support.",
+    "category": "Workshops & forums",
+    "researchArea": "High-dimensional statistics, inference, ML theory"
   },
   {
     "id": "W07",
@@ -853,7 +909,9 @@
         "label": "2027 event"
       }
     ],
-    "eligibility": "The school’s detailed call will specify attendance and funding rules."
+    "eligibility": "The school’s detailed call will specify attendance and funding rules.",
+    "category": "Summer schools",
+    "researchArea": "Scientific machine learning, surrogate modelling"
   },
   {
     "id": "W08",
@@ -877,7 +935,9 @@
         "label": "2027 event"
       }
     ],
-    "eligibility": "The detailed event call will specify eligibility and support."
+    "eligibility": "The detailed event call will specify eligibility and support.",
+    "category": "Workshops & forums",
+    "researchArea": "Efficient AI, resource-constrained learning"
   },
   {
     "id": "W09",
@@ -905,7 +965,9 @@
         "label": "UNESP relationship"
       }
     ],
-    "eligibility": "Check the dedicated school call for graduate eligibility and support."
+    "eligibility": "Check the dedicated school call for graduate eligibility and support.",
+    "category": "Research schools",
+    "researchArea": "Statistical physics of learning and inference"
   },
   {
     "id": "W10",
@@ -933,6 +995,8 @@
         "label": "UNESP relationship"
       }
     ],
-    "eligibility": "Check the dedicated school call for graduate eligibility and support."
+    "eligibility": "Check the dedicated school call for graduate eligibility and support.",
+    "category": "Research schools",
+    "researchArea": "Scientific machine learning, physics"
   }
 ]
