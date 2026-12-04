@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/styles.css
+!/docs/tracker.js
+!/docs/catalogue.json
+!/docs/mark.svg
+!/docs/BarlowCondensed-SemiBold.ttf
+!/docs/FONT-LICENSE.txt

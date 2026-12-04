@@ -1,0 +1,938 @@
+[
+  {
+    "id": "P01",
+    "name": "RC Trust",
+    "fullName": "RC Trust research internship",
+    "label": "Research internship",
+    "country": "Germany",
+    "city": "Dortmund / Bochum / Duisburg",
+    "type": "Research internship",
+    "sourceGroup": "Published routes",
+    "fit": "Trustworthy ML. Worldwide call aimed at MSc and PhD students.",
+    "duration": "Up to 90 days",
+    "period": "Usually summer 2027; host-agreed alternatives",
+    "deadline": "2026-12-31",
+    "timing": "2027 call; decisions late Jan / early Feb",
+    "funding": "Travel, housing and living costs covered.",
+    "action": "Choose a research group, prepare a focused research question and use the online application form.",
+    "links": [
+      {
+        "url": "https://rc-trust.ai/career/internship-program",
+        "label": "Programme"
+      },
+      {
+        "url": "https://rc-trust.ai/career/internship-program/application-form",
+        "label": "Apply"
+      },
+      {
+        "url": "https://rc-trust.ai/about/locations",
+        "label": "University locations"
+      },
+      {
+        "url": "https://rc-trust.ai/groups",
+        "label": "Groups"
+      }
+    ],
+    "eligibility": "For MSc and PhD students worldwide with relevant academic experience."
+  },
+  {
+    "id": "P02",
+    "name": "RIKEN R-CCS",
+    "fullName": "RIKEN R-CCS International HPC Internship",
+    "label": "International HPC internship",
+    "country": "Japan",
+    "city": "Tokyo (AI teams); other RIKEN sites",
+    "type": "Research internship",
+    "sourceGroup": "Published routes",
+    "fit": "Tokyo teams cover reasoning models, agentic AI and foundation-model infrastructure.",
+    "duration": "Up to 85 days",
+    "period": "Term 2: 3 Aug–23 Dec 2027",
+    "deadline": "2027-02-08",
+    "timing": "Term 2 closes at noon JST. Term 1 has closed.",
+    "funding": "Round trip, furnished apartment, eligible commuting and ¥3,000 per attendance day. Budget for accident and liability insurance.",
+    "action": "Complete both sheets of the RIKEN CV. Explain your first and second team choices, give your preferred dates and summarize research achievements. Upload the files and complete the form. An authorized university official supplies a letter after selection.",
+    "links": [
+      {
+        "url": "https://www.r-ccs.riken.jp/en/outreach/schools/20270413-1223/index.html",
+        "label": "2027 call"
+      },
+      {
+        "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf",
+        "label": "2027 host teams"
+      },
+      {
+        "url": "https://www.rio.scrc.iir.isct.ac.jp/en/member/yokota.html",
+        "label": "University appointment"
+      },
+      {
+        "url": "https://www.r-ccs.riken.jp/file/outreach-school/20270413-1223-1/internship2027-team-and-unit-list.pdf#page=3",
+        "label": "Term 2 teams"
+      },
+      {
+        "url": "https://www.r-ccs.riken.jp/en/research/aspd/asfmrt/",
+        "label": "Yokota team"
+      }
+    ],
+    "eligibility": "For doctoral students in computational science enrolled outside Japan throughout the internship."
+  },
+  {
+    "id": "P03",
+    "name": "RIKEN AIP",
+    "fullName": "RIKEN AIP international student visit",
+    "label": "Overseas student collaboration",
+    "country": "Japan",
+    "city": "Tokyo",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Masashi Sugiyama’s team develops methods for learning from imperfect information. Research topics include weak supervision and learning with noisy labels.",
+    "duration": "Choose 3–6 months",
+    "period": "2027 by host agreement; allow about 4 months",
+    "deadline": "",
+    "timing": "Rolling host-led arrangement; scheme also permits longer visits.",
+    "funding": "Round-trip travel, commuting and fixed accommodation allowances under the trainee scheme. Confirm the visit budget with the host.",
+    "action": "Prepare a research abstract and proposed dates. The home supervisor initiates contact with a RIKEN team.",
+    "links": [
+      {
+        "url": "https://aip.riken.jp/aip-osc2-0/",
+        "label": "Visitor scheme"
+      },
+      {
+        "url": "https://www.riken.jp/en/research/labs/aip/math/imperfect_inf_learn/index.html",
+        "label": "Sugiyama team"
+      },
+      {
+        "url": "https://aip.riken.jp/about-aip/leadership/?lang=en",
+        "label": "Leadership / university"
+      }
+    ],
+    "eligibility": "For enrolled MSc and PhD students with home-supervisor permission and a collaborating host."
+  },
+  {
+    "id": "P04",
+    "name": "Max Planck Computer Science internships",
+    "fullName": "Max Planck Computer Science internships",
+    "label": "Research internship",
+    "country": "Germany",
+    "city": "Saarbrücken / Kaiserslautern / Bochum",
+    "type": "Research internship",
+    "sourceGroup": "Published routes",
+    "fit": "ML, theoretical CS, security, algorithms; host dependent",
+    "duration": "Usually 12–14 weeks",
+    "period": "Target Sep–Dec 2027",
+    "deadline": "",
+    "timing": "May–Aug 2027 deadline passed. Other periods: apply at least 5 months ahead.",
+    "funding": "Living costs, housing and round-trip travel funded.",
+    "action": "Apply for an autumn visit; the FAQ explicitly requires no English-test certificate.",
+    "links": [
+      {
+        "url": "https://www.cis.mpg.de/internships/",
+        "label": "Internships"
+      },
+      {
+        "url": "https://www.imprs-trust.mpg.de/",
+        "label": "Graduate partners"
+      },
+      {
+        "url": "https://www.mpi-sp.org/77348/news_publication_24050222_transferred",
+        "label": "Ruhr cooperation"
+      }
+    ],
+    "eligibility": "PhD students worldwide may apply. The central scheme excludes MPI-IS."
+  },
+  {
+    "id": "P05",
+    "name": "Sony AI",
+    "fullName": "Sony Japan research internships",
+    "label": "Research internship",
+    "country": "Japan",
+    "city": "Tokyo",
+    "type": "Industry research internship",
+    "sourceGroup": "Published routes",
+    "fit": "Deep Generative Modeling, JR-116761. A fit if you can show published ML work and strong deep learning implementation skills.",
+    "duration": "Usually 3 months; up to 6",
+    "period": "Request Feb 2027 or later; role dependent",
+    "deadline": "",
+    "timing": "Rolling role recruitment; no universal 2027 intake date.",
+    "funding": "Japan internship package includes flights, housing, insurance, visa expenses, commuting and a daily living stipend.",
+    "action": "Pick one Sony position. For JR-116761, highlight a published result and line up a professional reference before interview. Confirm summer 2027 availability with the recruiter.",
+    "links": [
+      {
+        "url": "https://www.sony.com/en/SonyInfo/Careers/japan/",
+        "label": "Internship terms"
+      },
+      {
+        "url": "https://sonyglobal.wd1.myworkdayjobs.com/ja-JP/SonyJapanCareers/job/Tokyo---Roppongi/XMLNAME--Sony-Research-Research-Intern-for-Deep-Generative-Modeling-_JR-116761",
+        "label": "Research role"
+      }
+    ],
+    "eligibility": "For enrolled doctoral candidates. Technical and publication requirements vary by role."
+  },
+  {
+    "id": "P06",
+    "name": "Academia Sinica TIGP-X",
+    "fullName": "Academia Sinica TIGP-X",
+    "label": "Visiting PhD research",
+    "country": "Taiwan",
+    "city": "Taipei",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Computational learning theory, online learning, algorithms at IIS",
+    "duration": "Choose 3–6 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Rolling; exactly 6 months receives duration priority.",
+    "funding": "Category I: NT$50,000/month plus return economy airfare. Paid dormitory possible; availability and rent to confirm. Category II funding differs.",
+    "action": "Ask a potential host and your home adviser to develop a joint proposal.",
+    "links": [
+      {
+        "url": "https://www.sinica.edu.tw/en/cp/481",
+        "label": "Regulations"
+      },
+      {
+        "url": "https://asms.sinica.edu.tw/en/Doc/Detail?n=48",
+        "label": "Funding modes"
+      },
+      {
+        "url": "https://tigp.sinica.edu.tw/pages/2799",
+        "label": "University partnership"
+      }
+    ],
+    "eligibility": "For foreign PhD students. The host and home adviser develop a joint proposal."
+  },
+  {
+    "id": "P07",
+    "name": "NIMS Internship Program",
+    "fullName": "NIMS Internship Program",
+    "label": "Research internship",
+    "country": "Japan",
+    "city": "Tsukuba",
+    "type": "Research internship",
+    "sourceGroup": "Published routes",
+    "fit": "Bayesian / black-box optimization and materials data algorithms",
+    "duration": "Up to 90 days",
+    "period": "Fiscal 2027: April 2027 onward",
+    "deadline": "",
+    "timing": "2027 call announced for late Dec 2026, about one month; exact deadline pending.",
+    "funding": "Current guidance: ¥2,560/day plus designated accommodation within a cap. Graduate-student airfare normally not covered. Recheck 2027 call.",
+    "action": "Identify a host before the announced call opens.",
+    "links": [
+      {
+        "url": "https://www.nims.go.jp/hr-development/internship.html",
+        "label": "2027 notice"
+      },
+      {
+        "url": "https://www.nims.go.jp/eng/hr-development/hn1p3q000000amb3.html",
+        "label": "Funding / housing FAQ"
+      },
+      {
+        "url": "https://www.nims.go.jp/group/da/ryo_tamura/tamura_home_e.html",
+        "label": "University appointment"
+      }
+    ],
+    "eligibility": "Current PhD students can apply with a materials or AI research host."
+  },
+  {
+    "id": "P08",
+    "name": "EPFL visiting doctoral student route",
+    "fullName": "EPFL visiting doctoral student route",
+    "label": "Visiting PhD research",
+    "country": "Switzerland",
+    "city": "Lausanne",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Learning theory, optimization, robust ML; host dependent",
+    "duration": "Propose 2–6 months",
+    "period": "2027, host agreed; allow 4 months for registration",
+    "deadline": "",
+    "timing": "Rolling host invitation; individual funding commitment required.",
+    "funding": "EPFL requires at least CHF2,500/month available for housing/meals. Host tops up eligible existing funding; no automatic room or airfare award.",
+    "action": "Secure a suitable professor and written funding / housing plan.",
+    "links": [
+      {
+        "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/customized-curricula/exchange-doctoral-students/",
+        "label": "Visiting doctoral rules"
+      },
+      {
+        "url": "https://www.epfl.ch/about/overview/regulations-and-guidelines/compliance/due-diligence/",
+        "label": "Due diligence"
+      }
+    ],
+    "eligibility": "External doctoral students need a host, funding and institutional approval."
+  },
+  {
+    "id": "P09",
+    "name": "Aalto visiting doctoral student support",
+    "fullName": "Aalto visiting doctoral student support",
+    "label": "Visiting PhD research",
+    "country": "Finland",
+    "city": "Espoo",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Theoretical ML, probabilistic learning, optimization",
+    "duration": "1 week–2 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Host submits; monthly decisions except June/July.",
+    "funding": "Support for travel and accommodation; exact award agreed with host. Do not assume a full living stipend.",
+    "action": "Find an Aalto academic host and request a budgeted visit.",
+    "links": [
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/visiting-scientist-programmes",
+        "label": "Visiting programmes"
+      },
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq",
+        "label": "Summer FAQ / sanctions"
+      }
+    ],
+    "eligibility": "Current doctoral students need an Aalto academic host and an agreed budget."
+  },
+  {
+    "id": "P10",
+    "name": "Aalto University",
+    "fullName": "Aalto international summer research",
+    "label": "Summer research programme",
+    "country": "Finland",
+    "city": "Espoo",
+    "type": "Summer research internship",
+    "sourceGroup": "Published routes",
+    "fit": "Applications 7–31 Jan. Only selected projects take PhDs. The 2027 project list is due in mid-December. Deadline 23:59 Finnish time.",
+    "duration": "Usually 12 weeks",
+    "period": "June–August 2027",
+    "deadline": "2027-01-31",
+    "timing": "Applications 7–31 Jan 2027; project list expected Dec 2026.",
+    "funding": "€2,000+ monthly salary and €800 travel bonus from outside Europe. You pay rent. Travel bonus and salary arrive after you reach Finland.",
+    "action": "Check the project list for an AI opening that accepts PhDs. Prepare a CV, motivation letter, transcript, recommendation and English evidence. A university statement or a writing sample can substitute for an IELTS score.",
+    "links": [
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
+        "label": "Programme"
+      },
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/faq",
+        "label": "PhD eligibility / FAQ"
+      },
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/asci-international-summer-research-programme-project-list",
+        "label": "Project list"
+      },
+      {
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/how-to-apply-for-the-asci-international-summer-research-programme",
+        "label": "How to apply"
+      }
+    ],
+    "eligibility": "Only selected projects accept PhD students. Check the 2027 project description."
+  },
+  {
+    "id": "P11",
+    "name": "ICTP STEP doctoral visit",
+    "fullName": "ICTP STEP doctoral visit",
+    "label": "Sandwich PhD visit",
+    "country": "Italy",
+    "city": "Trieste",
+    "type": "Sandwich PhD visit",
+    "sourceGroup": "Published routes",
+    "fit": "Mathematical / statistical ML within physics and mathematics",
+    "duration": "Initial visit 3 months",
+    "period": "After selection in 2027",
+    "deadline": "2027-02-28",
+    "timing": "Collaborative doctoral arrangement; later annual renewals possible.",
+    "funding": "€1,400/month plus travel and medical insurance. Lodging is paid from the stipend.",
+    "action": "Develop a joint thesis research plan with home and Trieste hosts.",
+    "links": [
+      {
+        "url": "https://www.ictp.it/opportunity/ictpiaea-sandwich-training-education-programme",
+        "label": "STEP programme"
+      },
+      {
+        "url": "https://www.ictp.it/news/2026/11/call-applications-step-programme",
+        "label": "2027 call"
+      }
+    ],
+    "eligibility": "Doctoral students from eligible developing countries need a thesis plan and co-supervisors."
+  },
+  {
+    "id": "P12",
+    "name": "ICTP TRIL fellowship",
+    "fullName": "ICTP TRIL fellowship",
+    "label": "Research fellowship / visit",
+    "country": "Italy",
+    "city": "Host city varies; coordinator Trieste",
+    "type": "Research fellowship / visit",
+    "sourceGroup": "Published routes",
+    "fit": "Computational science, mathematical or statistical ML if host fits",
+    "duration": "Request 3–6 months",
+    "period": "Later 2027 plausible; selection may take 6–12 months",
+    "deadline": "2027-12-31",
+    "timing": "Published deadline; fully funded places limited and host co-funding common.",
+    "funding": "€1,300/month includes housing, meals and local transport; eligible travel and insurance support. Host helps find lodging.",
+    "action": "Propose a funded project with a suitable host; cap visit at 6 months.",
+    "links": [
+      {
+        "url": "https://www.ictp.it/opportunity/training-and-research-italian-laboratories-tril",
+        "label": "TRIL rules"
+      }
+    ],
+    "eligibility": "Applicants from eligible developing countries need at least a master’s degree and a suitable Italian host."
+  },
+  {
+    "id": "P13",
+    "name": "Heidelberg Laureate Forum 2027",
+    "fullName": "Heidelberg Laureate Forum 2027",
+    "label": "Academic forum",
+    "country": "Germany",
+    "city": "Heidelberg",
+    "type": "Academic forum",
+    "sourceGroup": "Published routes",
+    "fit": "Mathematics / computer science research networking",
+    "duration": "6 event days",
+    "period": "12–17 September 2027",
+    "deadline": "2027-02-11",
+    "timing": "Deadline 23:59 CET. Hotel dates 11–18 Sep 2027.",
+    "funding": "Hotel, meals, airport shuttle and insurance covered. Travel/visa grant is a separate application after acceptance.",
+    "action": "Apply to the doctoral category. Published required documents do not list an IELTS certificate.",
+    "links": [
+      {
+        "url": "https://www.heidelberg-laureate-forum.org/young-researchers/faq/",
+        "label": "Eligibility / funding"
+      },
+      {
+        "url": "https://www.heidelberg-laureate-forum.org/forum/14th-hlf-2027/",
+        "label": "2027 event"
+      },
+      {
+        "url": "https://www.heidelberg-laureate-forum.org/about/partners/",
+        "label": "University partner"
+      }
+    ],
+    "eligibility": "Worldwide doctoral applicants are eligible. Travel support uses a separate application."
+  },
+  {
+    "id": "P14",
+    "name": "DTU PES",
+    "fullName": "DTU PES Summer School — Excellence Scholarship",
+    "label": "Summer school",
+    "country": "Denmark",
+    "city": "Kongens Lyngby / Copenhagen area",
+    "type": "Summer school",
+    "sourceGroup": "Published routes",
+    "fit": "PhD school on ML and optimization for energy systems. Deadline 23:59 CET.",
+    "duration": "6 days",
+    "period": "23–28 May 2027",
+    "deadline": "2027-01-29",
+    "timing": "Up to 2 Excellence Scholarships; very limited award pool.",
+    "funding": "Up to two Excellence Scholarships. Fee waiver and up to DKK 14,500 total for travel, visa and lodging.",
+    "action": "Explain your research fit and financial need in the form. Also email your CV to pes-summerschool@dtu.dk. Choosing this scholarship removes you from consideration for a regular paid place.",
+    "links": [
+      {
+        "url": "https://energy-markets-school.dk/",
+        "label": "School"
+      },
+      {
+        "url": "https://energy-markets-school.dk/information/excellence-scholarship/",
+        "label": "Scholarship"
+      },
+      {
+        "url": "https://energy-markets-school.dk/information/prerequisites/",
+        "label": "Prerequisites"
+      },
+      {
+        "url": "https://energy-markets-school.dk/school-2027/apply/",
+        "label": "Apply"
+      }
+    ],
+    "eligibility": "PhD applicants need a relevant programming and optimization background."
+  },
+  {
+    "id": "C01",
+    "name": "CWI PhD research internships",
+    "fullName": "CWI PhD research internships",
+    "label": "Research internship",
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "type": "Research internship",
+    "sourceGroup": "Conditional leads",
+    "fit": "Learning theory, online learning, statistics",
+    "duration": "Up to 3 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Rolling contact with a research staff member.",
+    "funding": "Travel and studio accommodation paid, plus €1,200/month.",
+    "action": "Confirm first-year eligibility with a suitable research host.",
+    "links": [
+      {
+        "url": "https://www.cwi.nl/en/jobs/internships-for-phd-students-mfx/",
+        "label": "Internship rules"
+      },
+      {
+        "url": "https://www.cwi.nl/en/education/our-professors/list-of-cwi-professors/",
+        "label": "University appointments"
+      }
+    ],
+    "eligibility": "For sufficiently advanced PhD students at a foreign university. Confirm eligibility with the host."
+  },
+  {
+    "id": "C02",
+    "name": "COMPASS — ELLIS Institute / MPI-IS",
+    "fullName": "COMPASS — ELLIS Institute / MPI-IS",
+    "label": "Visiting PhD research",
+    "country": "Germany",
+    "city": "Tübingen",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Conditional leads",
+    "fit": "Agent safety/security, reasoning, LLM dynamics, multi-agent systems",
+    "duration": "3–6 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Rolling interest form; Sahar Abdelnabi group.",
+    "funding": "Funded visits explicitly offered, but stipend, airfare and accommodation terms are not published.",
+    "action": "Ask for a written funding and housing package before treating as a fit.",
+    "links": [
+      {
+        "url": "https://s-abdelnabi.github.io/group.html",
+        "label": "Group / funded visits"
+      },
+      {
+        "url": "https://ellis.institute/compass",
+        "label": "Official group"
+      },
+      {
+        "url": "https://ellis.institute/",
+        "label": "Institute partnership"
+      }
+    ],
+    "eligibility": "For PhD researchers with a strong research background. Funding terms need host confirmation."
+  },
+  {
+    "id": "C03",
+    "name": "Mila research internships",
+    "fullName": "Mila research internships",
+    "label": "Visiting PhD research",
+    "country": "Canada",
+    "city": "Montréal",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Conditional leads",
+    "fit": "Robust learning, statistical ML, agents; host dependent",
+    "duration": "Choose 3–6 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Supervisor-led recruitment and funding.",
+    "funding": "Funding amount and housing depend on supervisor/offer; no standard free room established.",
+    "action": "Identify an affiliated professor and request a fully budgeted offer.",
+    "links": [
+      {
+        "url": "https://mila.quebec/en/prospective-students/research-internships",
+        "label": "Research internships"
+      },
+      {
+        "url": "https://mila.quebec/en/recruitment",
+        "label": "Recruitment"
+      }
+    ],
+    "eligibility": "Graduate researchers need an affiliated supervisor and a funding agreement."
+  },
+  {
+    "id": "C04",
+    "name": "University of Waterloo / Mitacs Globalink Research Award",
+    "fullName": "University of Waterloo / Mitacs Globalink Research Award",
+    "label": "Research mobility award",
+    "country": "Canada",
+    "city": "Waterloo, Ontario",
+    "type": "Research mobility award",
+    "sourceGroup": "Conditional leads",
+    "fit": "Theoretical CS, ML, optimization; host dependent",
+    "duration": "12–24 weeks",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Requires available institutional allocation and both supervisors.",
+    "funding": "CAD6,000 per research unit. No free room; housing budget/top-up must be established, especially for a long stay.",
+    "action": "Confirm current Waterloo allocation and sufficient housing funding.",
+    "links": [
+      {
+        "url": "https://www.mitacs.ca/our-programs/globalink-research-award/",
+        "label": "Mitacs award"
+      },
+      {
+        "url": "https://uwaterloo.ca/research/find-and-apply-funding/find-funding/mitacs-globalink-research-award",
+        "label": "Waterloo guidance"
+      }
+    ],
+    "eligibility": "Current doctoral students need both supervisors and an available institutional allocation."
+  },
+  {
+    "id": "C05",
+    "name": "ISTA scientific internship",
+    "fullName": "ISTA scientific internship",
+    "label": "Research internship",
+    "country": "Austria",
+    "city": "Klosterneuburg, near Vienna",
+    "type": "Research internship",
+    "sourceGroup": "Conditional leads",
+    "fit": "Learning theory, statistics, optimization",
+    "duration": "Choose 2–6 months",
+    "period": "2027 by host agreement",
+    "deadline": "",
+    "timing": "Rolling; plan at least 4 months ahead.",
+    "funding": "Published baseline €1,583 gross/month, with PhD arrangements potentially different. Campus housing is charged and subject to availability.",
+    "action": "Obtain a host offer confirming net funding, room and eligibility.",
+    "links": [
+      {
+        "url": "https://phd.ista.ac.at/scientific-internships/",
+        "label": "Scientific internships"
+      }
+    ],
+    "eligibility": "External doctoral applicants can arrange a host-led visit. Pay and housing depend on the offer."
+  },
+  {
+    "id": "C06",
+    "name": "Microsoft Research Cambridge internship",
+    "fullName": "Microsoft Research Cambridge internship",
+    "label": "Industry research internship",
+    "country": "United Kingdom",
+    "city": "Cambridge",
+    "type": "Industry research internship",
+    "sourceGroup": "Conditional leads",
+    "fit": "ML theory, reasoning, agents; role dependent",
+    "duration": "Usually 12 weeks",
+    "period": "2027 start must be agreed with role",
+    "deadline": "",
+    "timing": "Apply only to a relevant live graduate internship.",
+    "funding": "Paid internship with relocation support; no accommodation guarantee or amount established.",
+    "action": "Confirm a 2027 role and whether relocation support covers rent.",
+    "links": [
+      {
+        "url": "https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/internships/",
+        "label": "Cambridge internships"
+      }
+    ],
+    "eligibility": "The live graduate role sets eligibility and work-permission requirements."
+  },
+  {
+    "id": "C07",
+    "name": "RIKEN CBS",
+    "fullName": "RIKEN CBS Summer Program, Plan A",
+    "label": "Summer research internship",
+    "country": "Japan",
+    "city": "Wako",
+    "type": "Summer research internship",
+    "sourceGroup": "Conditional leads",
+    "fit": "Computational neuroscience and NeuroAI.",
+    "duration": "About 2 months",
+    "period": "8 June–5 August 2027",
+    "deadline": "2027-01-08",
+    "timing": "Application and recommendation due at 09:00 JST.",
+    "funding": "Aid requires a separate request. Salary or other financial support generally makes applicants ineligible. Approved aid can cover lodging and capped airfare. You pay airfare upfront and cover meals.",
+    "action": "Check aid eligibility first. Prepare a CV, motivation letter, project description and aid request. Submit early so your referee can upload their letter. The published checklist does not ask for IELTS.",
+    "links": [
+      {
+        "url": "https://cbs.riken.jp/en/summer/before-applying.html",
+        "label": "Financial aid"
+      },
+      {
+        "url": "https://cbs.riken.jp/en/summer/apply.html",
+        "label": "2027 application"
+      },
+      {
+        "url": "https://cbs.riken.jp/en/renkei/about_program.html",
+        "label": "University appointments"
+      }
+    ],
+    "eligibility": "Graduate students can apply. Financial assistance depends on income and other support."
+  },
+  {
+    "id": "C08",
+    "name": "Isaac Newton Institute — AI for Maths participation",
+    "fullName": "Isaac Newton Institute — AI for Maths participation",
+    "label": "Research programme / workshop",
+    "country": "United Kingdom",
+    "city": "Cambridge",
+    "type": "Research programme / workshop",
+    "sourceGroup": "Conditional leads",
+    "fit": "Mathematical foundations and AI for mathematics",
+    "duration": "One-month programme announced",
+    "period": "Summer 2027; exact dates to confirm",
+    "deadline": "",
+    "timing": "Ordinary programme participation; not Ramanujan visiting studentship.",
+    "funding": "Organisers may offer lodging/food support to selected participants. No specific first-year PhD package verified for this programme.",
+    "action": "Wait for programme details or request organiser confirmation.",
+    "links": [
+      {
+        "url": "https://www.newton.ac.uk/events/how-to-participate/",
+        "label": "How to participate"
+      },
+      {
+        "url": "https://www.newton.ac.uk/news/ini-news/ini-awarded-funding-to-host-ai-for-maths-programme/",
+        "label": "AI for Maths announcement"
+      }
+    ],
+    "eligibility": "Invitation, funding and accommodation need organizer confirmation."
+  },
+  {
+    "id": "W01",
+    "name": "RIKEN IMS internship",
+    "fullName": "RIKEN IMS internship",
+    "label": "Research internship",
+    "country": "Japan",
+    "city": "Yokohama",
+    "type": "Research internship",
+    "sourceGroup": "Watchlist",
+    "fit": "Bioinformatics and scientific ML; topic fit must be checked",
+    "duration": "Previous call: 1–3 months",
+    "period": "2027 edition unconfirmed",
+    "deadline": "",
+    "timing": "Only FY2026 call verified; do not reuse its deadline.",
+    "funding": "Previous scheme: capped travel/lodging support and ¥3,000 per working day; 2027 terms not published.",
+    "action": "Monitor the next official call and identify a computational host.",
+    "links": [
+      {
+        "url": "https://www.ims.riken.jp/english/jobs/internship.php",
+        "label": "Internship page"
+      },
+      {
+        "url": "https://www.ims.riken.jp/english/jobs/joint_school.php",
+        "label": "Graduate partnerships"
+      }
+    ],
+    "eligibility": "Previous calls accepted MSc and PhD students. Check the next edition."
+  },
+  {
+    "id": "W02",
+    "name": "PolyU Research Student Attachment Programme, incoming",
+    "fullName": "PolyU Research Student Attachment Programme, incoming",
+    "label": "Visiting PhD research",
+    "country": "Hong Kong SAR, China",
+    "city": "Hung Hom / Kowloon",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Watchlist",
+    "fit": "Theoretical or reliable ML; choose academic host",
+    "duration": "Choose 3–6 months",
+    "period": "Expected next cycle spring 2027; exact call unverified",
+    "deadline": "",
+    "timing": "Normally calls in March/April and September/October.",
+    "funding": "Published allowance HK$400/day, capped at 180 days; tuition waived. Rent not separately paid. Current payment timetable to confirm.",
+    "action": "Monitor 2027 call; obtain host and home-supervisor support.",
+    "links": [
+      {
+        "url": "https://www.polyu.edu.hk/gs/current-students/faqs/",
+        "label": "Graduate School FAQ"
+      },
+      {
+        "url": "https://www.polyu.edu.hk/gs/docdrive/attachment_programme/RSAP-Incoming_Guidelines_2025-26-R1.pdf",
+        "label": "Prior published guidelines"
+      }
+    ],
+    "eligibility": "For doctoral students at eligible overseas institutions with home and host support."
+  },
+  {
+    "id": "W03",
+    "name": "Taiwan NSTC International Internship Pilot Program",
+    "fullName": "Taiwan NSTC International Internship Pilot Program",
+    "label": "Research internship",
+    "country": "Taiwan",
+    "city": "Host city to be announced",
+    "type": "Research internship",
+    "sourceGroup": "Watchlist",
+    "fit": "AI / ML projects depend on host list",
+    "duration": "2027 minimum 60 days; maximum unverified",
+    "period": "Generally June–October 2027",
+    "deadline": "",
+    "timing": "2027 launch announced; student applications expected late Dec 2026. No verified student deadline.",
+    "funding": "Do not carry the 2026 NT$1,000/day stipend into 2027. Final support and housing terms still need checking.",
+    "action": "Check the student call for project options, dates and housing support.",
+    "links": [
+      {
+        "url": "https://iipp.stpi.niar.org.tw/",
+        "label": "Programme announcement"
+      },
+      {
+        "url": "https://info.tcu.edu.tw/hot_news/today_activity_content.asp?app_no=1151204007",
+        "label": "4 Dec university notice"
+      },
+      {
+        "url": "https://iipp.stpi.niar.org.tw/faq",
+        "label": "FAQ (older terms)"
+      }
+    ],
+    "eligibility": "The next student call will specify eligible institutions and applicant criteria."
+  },
+  {
+    "id": "W04",
+    "name": "NIAR international internships / NCHC",
+    "fullName": "NIAR international internships / NCHC",
+    "label": "Research internship",
+    "country": "Taiwan",
+    "city": "Taiwan host centre to be selected",
+    "type": "Research internship",
+    "sourceGroup": "Watchlist",
+    "fit": "High-performance / scientific computing and AI",
+    "duration": "Previous call: 10–16 weeks",
+    "period": "2027 call unverified",
+    "deadline": "",
+    "timing": "Only 2026 official call located.",
+    "funding": "2026 PhD rate NT$8,000/week; possible 18% tax. Intern arranged/pays housing, airfare and insurance. Recheck 2027.",
+    "action": "Monitor NIAR and match to a suitable computing project.",
+    "links": [
+      {
+        "url": "https://www.niar.org.tw/en/xmdoc/cont?sid=0P336368741114192762&xsmsid=0I160457997407279810",
+        "label": "2026 programme reference"
+      }
+    ],
+    "eligibility": "Previous calls accepted foreign PhD students. Check the new call for eligibility."
+  },
+  {
+    "id": "W05",
+    "name": "Eastern European Machine Learning summer school",
+    "fullName": "Eastern European Machine Learning summer school",
+    "label": "Summer school",
+    "country": "2027 country unannounced",
+    "city": "2027 city unannounced",
+    "type": "Summer school",
+    "sourceGroup": "Watchlist",
+    "fit": "General and theoretical machine learning",
+    "duration": "Previous edition: about 1 week",
+    "period": "2027 edition unannounced",
+    "deadline": "",
+    "timing": "Do not carry 2026 Montenegro venue or dates forward.",
+    "funding": "Published need-based grants may cover full/partial fees, accommodation and travel; 2027 package not announced.",
+    "action": "Monitor next edition and apply for full financial assistance.",
+    "links": [
+      {
+        "url": "https://www.eeml.eu/",
+        "label": "School homepage"
+      },
+      {
+        "url": "https://www.eeml.eu/faq",
+        "label": "Eligibility / aid FAQ"
+      }
+    ],
+    "eligibility": "Previous editions accepted adult applicants worldwide. Check the 2027 call."
+  },
+  {
+    "id": "W06",
+    "name": "ICTP Youth in High-Dimensions",
+    "fullName": "ICTP Youth in High-Dimensions",
+    "label": "Research workshop",
+    "country": "Italy",
+    "city": "Trieste",
+    "type": "Research workshop",
+    "sourceGroup": "Watchlist",
+    "fit": "High-dimensional statistics, inference and ML theory",
+    "duration": "4 days",
+    "period": "14–17 June 2027",
+    "deadline": "",
+    "timing": "2027 dates announced; deadline not verified.",
+    "funding": "No event-specific housing or travel award published in accessible page. General ICTP assistance is not a guarantee.",
+    "action": "Check detailed call when available.",
+    "links": [
+      {
+        "url": "https://indico.ictp.it/event/11434",
+        "label": "2027 event"
+      }
+    ],
+    "eligibility": "The detailed event call will specify eligibility and support."
+  },
+  {
+    "id": "W07",
+    "name": "ICTP AI for Emulation, Hybrid and Surrogate Modeling in Science",
+    "fullName": "ICTP AI for Emulation, Hybrid and Surrogate Modeling in Science",
+    "label": "School and workshop",
+    "country": "Italy",
+    "city": "Trieste",
+    "type": "School and workshop",
+    "sourceGroup": "Watchlist",
+    "fit": "Scientific ML, surrogate modelling",
+    "duration": "8 days",
+    "period": "18–25 June 2027",
+    "deadline": "",
+    "timing": "2027 dates announced; deadline not verified.",
+    "funding": "Accommodation and travel support not verified for this specific 2027 event.",
+    "action": "Monitor the event-specific call.",
+    "links": [
+      {
+        "url": "https://indico.ictp.it/event/11436",
+        "label": "2027 event"
+      }
+    ],
+    "eligibility": "The school’s detailed call will specify attendance and funding rules."
+  },
+  {
+    "id": "W08",
+    "name": "ICTP Rethinking AI: Frugal Intelligence for Global Good",
+    "fullName": "ICTP Rethinking AI: Frugal Intelligence for Global Good",
+    "label": "Research workshop",
+    "country": "Italy",
+    "city": "Trieste",
+    "type": "Research workshop",
+    "sourceGroup": "Watchlist",
+    "fit": "Efficient AI and broad AI research",
+    "duration": "5 days",
+    "period": "28 June–2 July 2027",
+    "deadline": "",
+    "timing": "2027 dates announced; deadline not verified.",
+    "funding": "Accommodation and travel support not verified for this specific 2027 event.",
+    "action": "Monitor the event-specific call.",
+    "links": [
+      {
+        "url": "https://indico.ictp.it/event/11440",
+        "label": "2027 event"
+      }
+    ],
+    "eligibility": "The detailed event call will specify eligibility and support."
+  },
+  {
+    "id": "W09",
+    "name": "ICTP-SAIFR Physics of Inference and Learning school",
+    "fullName": "ICTP-SAIFR Physics of Inference and Learning school",
+    "label": "Summer / research school",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "type": "Summer / research school",
+    "sourceGroup": "Watchlist",
+    "fit": "Statistical physics of learning and inference; theoretical AI",
+    "duration": "12 days",
+    "period": "25 October–5 November 2027",
+    "deadline": "",
+    "timing": "Official calendar announced; dedicated call not verified.",
+    "funding": "No verified 2027 housing/travel award for this school yet.",
+    "action": "Monitor dedicated event page and full-support application.",
+    "links": [
+      {
+        "url": "https://www.ictp-saifr.org/2027-activities/",
+        "label": "2027 calendar"
+      },
+      {
+        "url": "https://www.ictp-saifr.org/brief-description/",
+        "label": "UNESP relationship"
+      }
+    ],
+    "eligibility": "Check the dedicated school call for graduate eligibility and support."
+  },
+  {
+    "id": "W10",
+    "name": "ICTP-SAIFR Machine Learning in Physics school",
+    "fullName": "ICTP-SAIFR Machine Learning in Physics school",
+    "label": "Research school",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "type": "Research school",
+    "sourceGroup": "Watchlist",
+    "fit": "Scientific ML / physics applications",
+    "duration": "12 days",
+    "period": "15–26 November 2027",
+    "deadline": "",
+    "timing": "Official calendar announced; dedicated call not verified.",
+    "funding": "No verified 2027 housing/travel award for this school yet.",
+    "action": "Monitor dedicated event page and funded participation rules.",
+    "links": [
+      {
+        "url": "https://www.ictp-saifr.org/2027-activities/",
+        "label": "2027 calendar"
+      },
+      {
+        "url": "https://www.ictp-saifr.org/brief-description/",
+        "label": "UNESP relationship"
+      }
+    ],
+    "eligibility": "Check the dedicated school call for graduate eligibility and support."
+  }
+]

@@ -1,0 +1,164 @@
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+const storeKey = 'summer-research-index:2027:v1';
+const format = 'research-index-2027';
+const stages = ['Considering','Drafting','Preparing','Checking eligibility','Monitoring opening','Ready','Submitted','Accepted','Declined','Closed'];
+const outcomes = ['Awaiting response','Accepted','Not accepted','Other decision'];
+const terminal = ['Submitted','Accepted','Declined','Closed'];
+const seed = new Set(['P01','P02','P03','P05','P10','P14','C07']);
+const documents = [
+  ['cv','Academic CV','Education, research experience and publications.'],
+  ['intro','Research introduction','A short description of your research question and methods.'],
+  ['draft','Programme-specific statement','A project idea tailored to the host or school.'],
+  ['transcript','University transcript','Academic record and grading scale.'],
+  ['reference','Recommendation letter','Referee, submission route and due date.'],
+  ['english','English proficiency evidence','A test score or an alternative accepted by the host.']
+];
+const cutoffs = {C07:'2027-01-08T00:00:00Z',P14:'2027-01-29T22:59:00Z',P10:'2027-01-31T21:59:00Z',P02:'2027-02-08T03:00:00Z',P13:'2027-02-11T22:59:00Z'};
+const clocks = {C07:'09:00 JST',P14:'23:59 CET',P10:'23:59 Finnish time',P02:'12:00 JST',P13:'23:59 CET'};
+const dateFmt = new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',timeZone:'UTC'});
+const dateText = date => date ? dateFmt.format(new Date(date+'T12:00:00Z')) : 'Open timing';
+const emptyState = () => ({format,version:1,entries:{},materials:{},milestone:{name:'',date:'',status:'Awaiting response'}});
+let catalogue = [], validIds = new Set(), state = emptyState(), scope = 'all', view = 'index', noticeTimer;
+const dialog = $('#dialog'), body = $('#dialog-content');
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if(text !== undefined && text !== null) node.textContent = text;
+  if(cls) node.className = cls;
+  return node;
+}
+function button(text, cls, action) {
+  const b=el('button',text,cls); b.type='button'; b.addEventListener('click',action); return b;
+}
+function label(text, input) { const l=el('label',text,'field'); l.append(input); return l; }
+function select(options,value) { const s=el('select'); options.forEach(v=>s.add(new Option(v,v))); s.value=value; return s; }
+function textField(type,value,max) { const i=el('input');i.type=type;i.value=value;if(max)i.maxLength=max;return i; }
+function entry(o,s=state) {return s.entries[o.id] ?? {status:'Considering',shortlisted:seed.has(o.id),notes:''};}
+function validate(s) {
+  const object=v=>v && typeof v==='object' && !Array.isArray(v);
+  const validDate=d=>typeof d==='string' && (d==='' || (/^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d+'T00:00:00Z').toISOString().startsWith(d)));
+  if(!object(s)||s.format!==format||s.version!==1||!object(s.entries)||!object(s.materials)||!object(s.milestone)) throw Error('Choose a Research Index workspace backup.');
+  const clean=emptyState();
+  for(const [key,v] of Object.entries(s.entries)) {
+    if(!validIds.has(key)||!object(v)||!stages.includes(v.status)||typeof v.shortlisted!=='boolean'||typeof v.notes!=='string'||v.notes.length>6000) throw Error('This backup contains an invalid application entry.');
+    clean.entries[key]={status:v.status,shortlisted:v.shortlisted,notes:v.notes};
+  }
+  for(const [key,ready] of Object.entries(s.materials)) {
+    if(!documents.some(d=>d[0]===key)||typeof ready!=='boolean') throw Error('This backup contains an invalid material.');
+    clean.materials[key]=ready;
+  }
+  const m=s.milestone;
+  if(typeof m.name!=='string'||m.name.length>120||!validDate(m.date)||!outcomes.includes(m.status)) throw Error('This backup contains an invalid milestone.');
+  clean.milestone={name:m.name,date:m.date,status:m.status}; return clean;
+}
+function read() {const raw=localStorage.getItem(storeKey);return raw?validate(JSON.parse(raw)):emptyState();}
+function notify(text){const n=$('#notice');n.textContent=text;n.classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.classList.remove('show'),3500);}
+function write(update) {
+  try {
+    const next=read();update(next);const clean=validate(next);
+    localStorage.setItem(storeKey,JSON.stringify(clean));state=clean;render();return true;
+  }catch(e){notify('Could not save. '+e.message);return false;}
+}
+function linkTo(url,text) {const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function showDialog(kind,title) {
+  body.replaceChildren();$('#dialog-kind').textContent=kind;dialog.setAttribute('aria-label',title);body.append(el('h2',title));
+  if(!dialog.open)dialog.showModal();
+}
+function section(title,text){if(!text)return;body.append(el('h3',title),el('p',text));}
+function dayLine(o){return o.deadline?dateText(o.deadline)+' '+o.deadline.slice(0,4)+(clocks[o.id]?' · '+clocks[o.id]:''):'Host or call dependent';}
+function openProgramme(o) {
+  showDialog('Programme record',o.name);
+  body.append(el('p',o.country+' / '+o.label,'record-meta'));
+  const facts=el('dl',null,'facts');
+  for(const [k,v] of [['Listing',o.sourceGroup],['Apply by',dayLine(o)],['Duration',o.duration],['Visit window',o.period]]){facts.append(el('dt',k),el('dd',v));}body.append(facts);
+  const initial=entry(o), f=el('form'), stage=select(stages,initial.status), shortlist=textField('checkbox',''), notes=el('textarea');
+  shortlist.checked=initial.shortlisted;notes.value=initial.notes;notes.maxLength=6000;notes.rows=3;
+  const check=el('label',null,'checkline');check.append(shortlist,document.createTextNode('On my shortlist'));
+  const pair=el('div',null,'pair');pair.append(label('Application stage',stage),check);
+  const submit=el('button','Save changes','solid');submit.type='submit';f.append(pair,label('My notes',notes),submit);
+  f.onsubmit=e=>{e.preventDefault();if(write(s=>{
+    if(JSON.stringify(entry(o,s))!==JSON.stringify(initial))throw Error('This programme changed in another tab. Reopen it first.');
+    s.entries[o.id]={status:stage.value,shortlisted:shortlist.checked,notes:notes.value};
+  })){dialog.close();notify('Application saved.')}};
+  body.append(f);section('Research fit',o.fit);section('Funding and accommodation',o.funding);section('Eligibility',o.eligibility);section('Call timing',o.timing);section('Next step',o.action);
+  const links=el('div',null,'sources');o.links.forEach(l=>links.append(linkTo(l.url,l.label)));body.append(links);
+}
+function editMilestone(){
+  showDialog('Submission plan','Edit milestone');
+  const initial={...state.milestone},f=el('form'),name=textField('text',initial.name,120),date=textField('date',initial.date),status=select(outcomes,initial.status);
+  name.placeholder='Decision or event';const save=el('button','Save milestone','solid');save.type='submit';
+  f.append(label('Milestone name',name),label('Expected date',date),label('Response',status),save);
+  f.onsubmit=e=>{e.preventDefault();if(write(s=>{
+    if(JSON.stringify(s.milestone)!==JSON.stringify(initial))throw Error('The milestone changed. Reopen it first.');
+    s.milestone={name:name.value.trim(),date:date.value,status:status.value};
+  })){dialog.close();notify('Milestone saved.')}};body.append(f);
+}
+function workspace(){
+  showDialog('Browser storage','Workspace');
+  body.append(el('p','Your shortlist, stages, notes and milestone are stored in this browser. Export a backup to move them to another device.'));
+  const exportB=button('Export workspace','solid',()=>{
+    try {const url=URL.createObjectURL(new Blob([JSON.stringify(read(),null,2)],{type:'application/json'}));const a=el('a');a.href=url;a.download='research-index-workspace.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}catch(e){notify(e.message)}
+  });body.append(exportB,el('h3','Import workspace'),el('p','Choose a backup to preview. Restoring it replaces the workspace in this browser.'));
+  const file=textField('file','');file.accept='.json,application/json';const preview=el('div',null,'import-preview');preview.setAttribute('aria-live','polite');body.append(label('Backup file',file),preview);
+  file.onchange=async()=>{preview.replaceChildren();const f=file.files?.[0];if(!f)return;
+    try{if(f.size>1024*1024)throw Error('The file is too large.');const candidate=validate(JSON.parse(await f.text()));
+      const count=catalogue.filter(o=>entry(o,candidate).shortlisted).length;
+      preview.append(el('p',count+' shortlisted · '+(candidate.milestone.name||'No milestone')),button('Restore this backup','solid',()=>{
+        try{localStorage.setItem(storeKey,JSON.stringify(candidate));state=candidate;$('#load-error').hidden=true;render();dialog.close();notify('Workspace restored.');}
+        catch(e){preview.replaceChildren(el('p','Could not restore. '+e.message));}
+      }));
+    }catch(e){preview.textContent='Could not import. '+e.message;}
+  };
+}
+function ordered(list) {return [...list].sort((a,b)=>(a.deadline||'9999').localeCompare(b.deadline||'9999') || a.name.localeCompare(b.name));}
+function updateList() {
+  const query=$('#search').value.trim().toLowerCase(), filter=$('#filter').value;
+  const list=ordered(catalogue.filter(o=>(scope==='all'||entry(o).shortlisted)&&(filter==='All stages'||entry(o).status===filter)&&[o.name,o.fullName,o.country,o.type,o.fit].join(' ').toLowerCase().includes(query)));
+  $('#tally').textContent=list.length+' '+(list.length===1?'record':'records');
+  const frag=document.createDocumentFragment();
+  for(const o of list){
+    const e=entry(o),tr=el('tr'),org=el('td');const title=button(o.name,'programme',()=>openProgramme(o));
+    org.append(title,el('small',o.country+' / '+o.label,'sub'));const stage=el('td',e.status,'stage'),due=el('td',dateText(o.deadline),'due');
+    const star=button(e.shortlisted?'★':'☆','star',()=>write(s=>{const current=entry(o,s);s.entries[o.id]={...current,shortlisted:!current.shortlisted};}));
+    star.setAttribute('aria-label',(e.shortlisted?'Remove ':'Shortlist ')+o.name+(e.shortlisted?' from shortlist':''));star.setAttribute('aria-pressed',String(e.shortlisted));
+    const end=el('td');end.append(star);tr.append(org,stage,due,end);frag.append(tr);
+  }
+  $('#rows').replaceChildren(frag);$('#empty').hidden=list.length!==0;
+}
+function deadlineRow(o,compact){
+  const b=button('','deadline-row',()=>openProgramme(o));b.append(el('time',dateText(o.deadline)),el('span',o.name));if(!compact)b.append(el('small',dayLine(o)));return b;
+}
+function render(){
+  const short=catalogue.filter(o=>entry(o).shortlisted), fixed=ordered(short.filter(o=>o.deadline));
+  const today=new Date().toLocaleDateString('sv-SE');
+  const upcoming=fixed.filter(o=>!terminal.includes(entry(o).status)&&(cutoffs[o.id]?Date.parse(cutoffs[o.id])>Date.now():o.deadline>=today));
+  const first=upcoming[0];$('#total-count').textContent=catalogue.length;$('#short-count').textContent=short.length;
+  const next=$('#next-date');next.disabled=!first;next.textContent=first?dateText(first.deadline):'—';next.onclick=first?()=>openProgramme(first):null;$('#next-name').textContent=first?first.name:'No upcoming deadlines';
+  const m=state.milestone;$('#milestone-name').textContent=m.name||'Set a milestone';$('#milestone-detail').textContent=m.name?[m.date?dateText(m.date)+' '+m.date.slice(0,4):'',m.status].filter(Boolean).join(' / '):'Plan around a decision or result.';
+  $('#milestone-rule').textContent=m.name?(m.status==='Awaiting response'?'Prepare now and hold later-deadline submissions until the response arrives.':'Refresh your materials with the outcome before submitting.'):'';
+  $('#rail-deadlines').replaceChildren(...(upcoming.length?upcoming.slice(0,3).map(o=>deadlineRow(o,true)):[el('p','No upcoming shortlist deadlines.')]));
+  const other=short.filter(o=>!o.deadline);const dr=$('#deadline-rows');dr.replaceChildren(...fixed.map(o=>deadlineRow(o,false)));if(!fixed.length)dr.append(el('p','Add a programme with a fixed deadline to your shortlist.'));
+  if(other.length){dr.append(el('h3','Host or call dependent'));other.forEach(o=>dr.append(button(o.name,'rolling',()=>openProgramme(o))));}
+  const nodes=documents.map(([key,name,desc])=>{const l=el('label',null,'material'),i=textField('checkbox','');i.checked=!!state.materials[key];i.onchange=()=>{const value=i.checked;if(!write(s=>{s.materials[key]=value}))i.checked=!value;};const div=el('div');div.append(el('strong',name),el('small',desc,'sub'));l.append(i,div);return l;});
+  $('#materials').replaceChildren(...nodes);$('#material-count').textContent=documents.filter(d=>state.materials[d[0]]).length+' / '+documents.length+' READY';
+  for(const b of $$('[data-scope]'))b.setAttribute('aria-pressed',String(scope===b.dataset.scope));
+  updateList();navigate();
+}
+function navigate(){
+  const route=location.hash.slice(1);view=['deadlines','materials'].includes(route)?route:'index';
+  for(const v of ['index','deadlines','materials'])$('#'+v+'-view').hidden=v!==view;
+  for(const a of $$('nav a')){if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
+}
+async function init(){
+  const res=await fetch('./catalogue.json');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
+  try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
+  stages.forEach(s=>$('#filter').add(new Option(s,s)));
+  $('#filter').onchange=updateList;$('#search').oninput=updateList;
+  for(const b of $$('[data-scope]'))b.onclick=()=>{scope=b.dataset.scope;render()};
+  $('#workspace-open').onclick=workspace;$('#milestone-open').onclick=editMilestone;$('#dialog-close').onclick=()=>dialog.close();
+  dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}};
+  window.addEventListener('hashchange',navigate);
+  window.addEventListener('storage',e=>{if(e.key===storeKey||e.key===null){try{state=read();render()}catch{notify('Could not load the latest workspace.')}}});
+  render();setInterval(()=>{if(!document.hidden)render()},60000);
+}
+init().catch(e=>{$('#load-error').textContent=e.message+' Reload to try again.';$('#load-error').hidden=false;});

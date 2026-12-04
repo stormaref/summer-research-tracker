@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f6f2"><meta name="description" content="A working index of AI summer schools, research visits and internships for 2027.">
+<title>Summer Research Index · 2027</title><link rel="icon" href="./mark.svg"><link rel="stylesheet" href="./styles.css"><script type="module" src="./tracker.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to opportunities</a>
+<header class="top"><a href="#index" class="wordmark" aria-label="Research Index home"><span class="logomark" aria-hidden="true"></span>Research Index</a><nav aria-label="Workspace"><a href="#index">Index</a><a href="#deadlines">Deadlines</a><a href="#materials">Materials</a></nav><button id="workspace-open" class="data-button">Workspace</button></header>
+<main class="page" id="content">
+<div class="mast"><div><div class="issue">Research opportunities <span>/</span> 2027 season</div><h1>Summer research<span>.</span></h1></div><div class="next"><span class="issue">Next shortlisted deadline</span><button id="next-date" disabled>Loading…</button><span id="next-name"></span></div></div>
+<div class="layout"><section class="register">
+<section id="index-view"><div class="section-head"><h2>Opportunity index</h2><span class="folio" id="tally" aria-live="polite"></span></div>
+<div class="controls"><div class="tabs" role="group" aria-label="Opportunity list"><button data-scope="all" aria-pressed="true">All <span id="total-count"></span></button><button data-scope="short" aria-pressed="false">Shortlist <span id="short-count"></span></button></div><div class="lookup"><label><span class="sr">Search programmes</span><input type="search" id="search" placeholder="Find a programme…" autocomplete="off"></label><label class="stage-filter"><span class="sr">Filter by stage</span><select id="filter"><option>All stages</option></select></label></div></div>
+<table><thead><tr><th>Programme</th><th>Stage</th><th>Apply by</th><th><span class="sr">Shortlist</span></th></tr></thead><tbody id="rows"></tbody></table><p id="empty" hidden>No programmes match. Try another search or stage.</p></section>
+<section id="deadlines-view" hidden><div class="section-head"><h2>Deadline register</h2></div><p class="helper">Shortlisted programmes in deadline order. Times follow the host’s call.</p><div id="deadline-rows"></div></section>
+<section id="materials-view" hidden><div class="section-head"><h2>Application materials</h2><span class="folio" id="material-count"></span></div><div id="materials"></div></section>
+</section>
+<aside><section class="rail-block"><h2>Submission plan</h2><div class="milestone"><div class="issue">Next milestone</div><h3 id="milestone-name">Set a milestone</h3><p id="milestone-detail"></p><p id="milestone-rule"></p><button class="text-action" id="milestone-open">Edit milestone</button></div></section><section class="rail-block"><h2>Shortlist deadlines</h2><div id="rail-deadlines"></div><a class="text-action" href="#deadlines">Full calendar</a></section></aside>
+</div><p id="load-error" hidden role="alert"></p>
+<footer><span>Summer Research Index, 2027</span><span>Workspace edits save in this browser</span></footer>
+</main>
+<dialog id="dialog"><div class="dialog-top"><span id="dialog-kind"></span><button id="dialog-close" aria-label="Close">×</button></div><div id="dialog-content"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+</body></html>
