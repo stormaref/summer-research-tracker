@@ -2,7 +2,7 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const storeKey = 'summer-research-index:2027:v1';
 const format = 'research-index-2027';
-const stages = ['Considering','Drafting','Preparing','Checking eligibility','Monitoring opening','Ready','Submitted','Accepted','Declined','Closed'];
+const stages = ['Considering','Drafting','Preparing','Checking eligibility','Monitoring opening','Ready','Contacted','Part I submitted','Submitted','Accepted','Declined','Closed'];
 const outcomes = ['Awaiting response','Accepted','Not accepted','Other decision'];
 const terminal = ['Submitted','Accepted','Declined','Closed'];
 const seed = new Set(['P01','P02','P03','P05','P10','P14','C07']);
@@ -142,7 +142,10 @@ function updateList() {
   const query = $('#search').value.trim().toLowerCase();
   const stage = $('#filter').value;
   const matches = ordered(catalogue.filter(o => {
-    if (stage !== 'All stages' && entry(o).status !== stage) return false;
+    const current = entry(o).status;
+    if (stage === 'Remaining') {
+      if (terminal.includes(current) || ['Contacted', 'Part I submitted'].includes(current)) return false;
+    } else if (stage !== 'All stages' && current !== stage) return false;
     const searchable = [o.name, o.fullName, o.city, o.country, o.type, o.category, o.researchArea, o.fit];
     return searchable.join(' ').toLowerCase().includes(query);
   }));
@@ -219,7 +222,7 @@ function navigate(){
   for(const a of $$('nav a')){if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
 }
 async function init(){
-  const res=await fetch('./catalogue.json?v=2');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
+  const res=await fetch('./catalogue.json?v=3');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
   try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
   setupCategories();
   stages.forEach(s=>$('#filter').add(new Option(s,s)));

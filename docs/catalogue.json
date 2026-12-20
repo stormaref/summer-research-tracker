@@ -318,9 +318,9 @@
     "duration": "Usually 12 weeks",
     "period": "June–August 2027",
     "deadline": "2027-01-31",
-    "timing": "Applications 7–31 Jan 2027; project list expected Dec 2026.",
+    "timing": "2027 applications run from 7 to 31 January. The project list is available.",
     "funding": "€2,000+ monthly salary and €800 travel bonus from outside Europe. You pay rent. Travel bonus and salary arrive after you reach Finland.",
-    "action": "Check the project list for an AI opening that accepts PhDs. Prepare a CV, motivation letter, transcript, recommendation and English evidence. A university statement or a writing sample can substitute for an IELTS score.",
+    "action": "Check the eligible degree levels in the project descriptions. Submit one application with up to three projects, a CV, motivation letter, transcript, recommendation and evidence of English.",
     "links": [
       {
         "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
@@ -548,9 +548,9 @@
     "duration": "Choose 3–6 months",
     "period": "2027 by host agreement",
     "deadline": "",
-    "timing": "Supervisor-led recruitment and funding.",
+    "timing": "Research internships run year-round. Individual supervisors choose whom to invite.",
     "funding": "Funding amount and housing depend on supervisor/offer; no standard free room established.",
-    "action": "Identify an affiliated professor and request a fully budgeted offer.",
+    "action": "Apply through MyMila with a CV, motivation letter, transcripts and publication list. A recommendation is optional. Arrange temporary registration with the host university after an invitation.",
     "links": [
       {
         "url": "https://mila.quebec/en/prospective-students/research-internships",
@@ -777,31 +777,27 @@
     "fullName": "Taiwan NSTC International Internship Pilot Program",
     "label": "Research internship",
     "country": "Taiwan",
-    "city": "",
+    "city": "Host city varies",
     "type": "Research internship",
-    "sourceGroup": "Watchlist",
+    "sourceGroup": "Published routes",
     "fit": "AI / ML projects depend on host list",
-    "duration": "2027 minimum 60 days; maximum unverified",
-    "period": "Generally June–October 2027",
-    "deadline": "",
-    "timing": "2027 launch announced; student applications expected late Dec 2026. No verified student deadline.",
-    "funding": "Do not carry the 2026 NT$1,000/day stipend into 2027. Final support and housing terms still need checking.",
-    "action": "Check the student call for project options, dates and housing support.",
+    "duration": "60–90 consecutive days",
+    "period": "Start June–October 2027 and finish by 31 December.",
+    "deadline": "2027-02-15",
+    "timing": "Open Matching applicants must request an account by 15 February and complete matching by 19 February 2027.",
+    "funding": "NT$1,000 per day. Interns pay for flights, insurance, accommodation and other living costs.",
+    "action": "Apply for an account early, then agree on a project and dates with a host through Open Matching.",
     "links": [
       {
-        "url": "https://iipp.stpi.niar.org.tw/",
-        "label": "Programme announcement"
-      },
-      {
-        "url": "https://info.tcu.edu.tw/hot_news/today_activity_content.asp?app_no=1151204007",
-        "label": "4 Dec university notice"
-      },
-      {
         "url": "https://iipp.stpi.niar.org.tw/faq",
-        "label": "FAQ (older terms)"
+        "label": "2027 deadlines and support"
+      },
+      {
+        "url": "https://iipp.stpi.niar.org.tw/",
+        "label": "Matching portal"
       }
     ],
-    "eligibility": "The next student call will specify eligible institutions and applicant criteria.",
+    "eligibility": "PhD students at eligible overseas universities must stay enrolled for the full visit. Check the programme rules before applying.",
     "category": "Research internships",
     "researchArea": "AI and machine learning (project-dependent)"
   },
@@ -836,17 +832,17 @@
     "name": "Eastern European Machine Learning summer school",
     "fullName": "Eastern European Machine Learning summer school",
     "label": "Summer school",
-    "country": "",
-    "city": "",
+    "country": "Romania",
+    "city": "Brașov",
     "type": "Summer school",
     "sourceGroup": "Watchlist",
     "fit": "General and theoretical machine learning",
-    "duration": "Previous edition: about 1 week",
-    "period": "2027 edition unannounced",
+    "duration": "6 days",
+    "period": "12–17 July 2027",
     "deadline": "",
-    "timing": "Do not carry 2026 Montenegro venue or dates forward.",
-    "funding": "Published need-based grants may cover full/partial fees, accommodation and travel; 2027 package not announced.",
-    "action": "Monitor next edition and apply for full financial assistance.",
+    "timing": "The 2027 dates and location are confirmed. Applications and aid details are still to be announced.",
+    "funding": "Financial assistance for 2027 is unconfirmed.",
+    "action": "Watch for the 2027 application form and check travel and accommodation support.",
     "links": [
       {
         "url": "https://www.eeml.eu/",
@@ -998,5 +994,187 @@
     "eligibility": "Check the dedicated school call for graduate eligibility and support.",
     "category": "Research schools",
     "researchArea": "Scientific machine learning, physics"
+  },
+  {
+    "id": "V01",
+    "name": "University of Oxford",
+    "fullName": "University of Oxford visiting doctoral research",
+    "label": "Visiting PhD research",
+    "country": "United Kingdom",
+    "city": "Oxford",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Computer vision, uncertainty and generalization. Research topic depends on the host.",
+    "duration": "Department agreement",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "The formal Recognised Student route has term dates and fees. Check financial support with the host.",
+    "action": "Confirm the correct route, term dates and any costs with the department before making travel plans.",
+    "links": [
+      {
+        "url": "https://www.ox.ac.uk/research/collaborate-with-us/visiting-academics-and-visiting-researchers",
+        "label": "Visiting researcher guidance"
+      }
+    ],
+    "eligibility": "Identify a research group and check whether a short academic visit or Recognised Student status applies.",
+    "category": "Research visits",
+    "researchArea": "Computer vision, uncertainty and generalization"
+  },
+  {
+    "id": "V02",
+    "name": "University of Cambridge",
+    "fullName": "University of Cambridge visiting doctoral research",
+    "label": "Visiting PhD research",
+    "country": "United Kingdom",
+    "city": "Cambridge",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Human-centred AI, reliable machine learning. Research topic depends on the host.",
+    "duration": "Department agreement",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "Ask about fees, financial support and accommodation. A doctoral studentship does not establish visitor funding.",
+    "action": "Ask the department whether the visit also requires registration through the Applicant Portal.",
+    "links": [
+      {
+        "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/visiting-students",
+        "label": "Visiting research students"
+      }
+    ],
+    "eligibility": "Approach a research group with a short proposal and check the department’s visitor procedure.",
+    "category": "Research visits",
+    "researchArea": "Human-centred AI, reliable machine learning"
+  },
+  {
+    "id": "V03",
+    "name": "ETH Zurich",
+    "fullName": "ETH Zurich visiting doctoral research",
+    "label": "Visiting PhD research",
+    "country": "Switzerland",
+    "city": "Zurich",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Statistical learning, robustness and distribution shift. Research topic depends on the host.",
+    "duration": "Guest category dependent",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "Confirm financial support and the timing of payments with the host group.",
+    "action": "Ask the host to check eligibility and initiate registration with the appropriate office.",
+    "links": [
+      {
+        "url": "https://ethz.ch/en/studies/non-degree-courses/project/alternatives.html",
+        "label": "Guest route"
+      }
+    ],
+    "eligibility": "Visiting doctoral researchers may qualify as guests. Eligibility depends on institutional affiliation and guest category.",
+    "category": "Research visits",
+    "researchArea": "Statistical learning, robustness and distribution shift"
+  },
+  {
+    "id": "V04",
+    "name": "Imperial College London",
+    "fullName": "Imperial College London visiting doctoral research",
+    "label": "Visiting PhD research",
+    "country": "United Kingdom",
+    "city": "London",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Probabilistic machine learning and computer vision. Research topic depends on the host.",
+    "duration": "Department agreement",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "Check whether tuition can be reduced or waived. Travel and housing need separate arrangements.",
+    "action": "Confirm supervision, visitor category, tuition and funding with the department before applying.",
+    "links": [
+      {
+        "url": "https://www.imperial.ac.uk/study/apply/visiting-students/",
+        "label": "Visiting students"
+      }
+    ],
+    "eligibility": "Independent visiting research students need a willing academic host in the relevant department.",
+    "category": "Research visits",
+    "researchArea": "Probabilistic machine learning and computer vision"
+  },
+  {
+    "id": "V05",
+    "name": "University of Toronto",
+    "fullName": "University of Toronto visiting doctoral research",
+    "label": "Visiting graduate student",
+    "country": "Canada",
+    "city": "Toronto, Ontario",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Computer vision, interactive annotation and representation learning. Research topic depends on the host.",
+    "duration": "Host agreement",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "Confirm incidental fees, insurance, travel and housing costs before committing.",
+    "action": "Agree on a project, dates and budget, then obtain the required signatures on the invitation.",
+    "links": [
+      {
+        "url": "https://web.cs.toronto.edu/graduate/visiting-students",
+        "label": "Computer Science visitors"
+      }
+    ],
+    "eligibility": "The International Visiting Graduate Student route allows research with an eligible host while remaining enrolled at the home university.",
+    "category": "Research visits",
+    "researchArea": "Computer vision, interactive annotation and representation learning"
+  },
+  {
+    "id": "V06",
+    "name": "University College London",
+    "fullName": "University College London visiting doctoral research",
+    "label": "Visiting PhD research",
+    "country": "United Kingdom",
+    "city": "London",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Statistical learning, latent variable models and inference. Research topic depends on the host.",
+    "duration": "3–12 months",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "Confirm tuition, accommodation and travel support with the department.",
+    "action": "Check the department’s deadline for the proposed start date. Prepare two academic referees, English transcripts and a project proposal.",
+    "links": [
+      {
+        "url": "https://www.ucl.ac.uk/study/international/study-abroad-and-exchange/visiting-research-students",
+        "label": "Visiting research students"
+      }
+    ],
+    "eligibility": "Visiting researchers continue a doctorate at their home university and need a UCL supervisor and home support.",
+    "category": "Research visits",
+    "researchArea": "Statistical learning, latent variable models and inference"
+  },
+  {
+    "id": "V07",
+    "name": "University of Waterloo IVGS",
+    "fullName": "University of Waterloo IVGS visiting doctoral research",
+    "label": "Visiting graduate student",
+    "country": "Canada",
+    "city": "Waterloo, Ontario",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Published routes",
+    "fit": "Applied mathematics, consensus and neural networks. Research topic depends on the host.",
+    "duration": "Host agreement",
+    "period": "2027 by agreement with the host",
+    "deadline": "",
+    "timing": "Arrange supervision and check the host department’s timeline before applying.",
+    "funding": "IVGS is a visiting arrangement. A separate funding award or sponsorship needs its own approval.",
+    "action": "Confirm host and funding, complete Form A and obtain the required approvals before the graduate application.",
+    "links": [
+      {
+        "url": "https://uwaterloo.ca/current-graduate-students/international-visiting-graduate-students",
+        "label": "Visiting graduate students"
+      }
+    ],
+    "eligibility": "The International Visiting Graduate Student route requires an academic host and permission from the student’s home university.",
+    "category": "Research visits",
+    "researchArea": "Applied mathematics, consensus and neural networks"
   }
 ]
