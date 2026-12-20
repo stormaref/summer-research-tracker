@@ -1176,5 +1176,31 @@
     "eligibility": "The International Visiting Graduate Student route requires an academic host and permission from the student’s home university.",
     "category": "Research visits",
     "researchArea": "Applied mathematics, consensus and neural networks"
+  },
+  {
+    "id": "V08",
+    "name": "EPFL VILAB",
+    "fullName": "EPFL Visual Intelligence and Learning Laboratory",
+    "label": "Laboratory application",
+    "country": "Switzerland",
+    "city": "Lausanne",
+    "type": "Visiting PhD research",
+    "sourceGroup": "Laboratory contacts",
+    "fit": "Computer vision, cross-modal prediction and learning from multiple tasks.",
+    "duration": "Confirm with the laboratory",
+    "period": "By agreement with the laboratory",
+    "deadline": "",
+    "timing": "Check with the laboratory for openings and the current application process.",
+    "funding": "Confirm sponsorship and funding for the visit before committing to dates.",
+    "action": "Review current projects, state research interests and availability, and check any separate EPFL visitor requirements.",
+    "links": [
+      {
+        "url": "https://vilab.epfl.ch/",
+        "label": "Laboratory and research"
+      }
+    ],
+    "eligibility": "Check which route the laboratory accepts for external doctoral researchers.",
+    "category": "Research visits",
+    "researchArea": "Computer vision, multimodal and self-supervised learning"
   }
 ]

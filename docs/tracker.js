@@ -222,7 +222,7 @@ function navigate(){
   for(const a of $$('nav a')){if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
 }
 async function init(){
-  const res=await fetch('./catalogue.json?v=3');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
+  const res=await fetch('./catalogue.json?v=4');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
   try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
   setupCategories();
   stages.forEach(s=>$('#filter').add(new Option(s,s)));
