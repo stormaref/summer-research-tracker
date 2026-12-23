@@ -158,3 +158,36 @@ dialog{border:2px solid var(--ink);border-radius:0;background:var(--paper);color
   .tabs button, #actions-only { font-size: .81rem; padding: 7px 6px; }
   .action-flag { font-size: .8rem; }
 }
+
+/* The progress view uses the same records, selection and filters as the index. */
+#opportunity-table thead tr[hidden] { display: none; }
+#opportunity-table.progress-table thead th:first-child { width: 30%; }
+#opportunity-table.progress-table thead th:nth-child(2) { width: 34%; }
+#opportunity-table.progress-table thead th:nth-child(3) { width: 30%; }
+#opportunity-table.progress-table thead th:last-child { width: 6%; }
+.progress-table .index-record td { vertical-align: top; }
+.progress-done, .progress-wait {
+  font-size: .9rem;
+  line-height: 1.48;
+  white-space: pre-line;
+}
+.progress-wait { color: #315455; }
+.progress-status {
+  margin-top: 6px;
+  font: 600 .76rem/1.45 var(--mono);
+  color: var(--ink);
+}
+@container (max-width: 595px) {
+  .progress-done, .progress-wait { grid-column: 1 / -1; margin-top: 9px; }
+  .progress-done::before, .progress-wait::before {
+    display: block;
+    font: 600 .72rem/1.5 var(--mono);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .progress-done::before { content: "Done"; }
+  .progress-wait::before { content: "Waiting for"; }
+}
+@media (max-width: 830px) { .top nav { gap: 12px; } }
+@media (max-width: 390px) { .top nav { gap: 6px; justify-content: space-between; } }

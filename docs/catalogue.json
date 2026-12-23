@@ -2097,6 +2097,10 @@
       {
         "url": "https://papers.neurips.cc/paper_files/paper/2020/hash/5607fe8879e4fd269e88387e8cb30b7e-Abstract.html",
         "label": "Part-dependent label noise"
+      },
+      {
+        "label": "Lab and contact",
+        "url": "https://tongliang-liu.github.io/"
       }
     ]
   },
@@ -2410,6 +2414,37 @@
       {
         "label": "MSc admissions",
         "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      }
+    ]
+  },
+  {
+    "label": "Exchange or study abroad research",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "3–12 months",
+    "period": "Flexible start dates throughout the year",
+    "deadline": "",
+    "timing": "Apply at least 12 weeks before the intended start date.",
+    "funding": "Host faculties typically waive study abroad research tuition. Confirm the waiver and ask separately about living costs and travel.",
+    "eligibility": "Enrolment in a recognised overseas research degree, relevant research, English evidence and written supervisor agreement are required.",
+    "action": "Agree on a project and secure written support from a temporary supervisor before applying. Check English documentation with the graduate research office.",
+    "country": "Australia",
+    "name": "University of Melbourne",
+    "city": "Melbourne",
+    "id": "AU10",
+    "host": "Iman Shames",
+    "researchArea": "Optimisation, decision making under uncertainty and control",
+    "fit": "The DINGO Lab studies decision making and control with limited resources. One question is how to divide a fixed computation budget between feasibility and objective improvement in constrained optimal control.",
+    "fullName": "University of Melbourne · Iman Shames · DINGO Lab · Systems engineering",
+    "links": [
+      {
+        "label": "DINGO Lab and contact",
+        "url": "https://eemensch.github.io/"
+      },
+      {
+        "url": "https://study.unimelb.edu.au/how-to-apply/international-exchange-and-study-abroad/research-program",
+        "label": "Research visit rules and fees"
       }
     ]
   }
