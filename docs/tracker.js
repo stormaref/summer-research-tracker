@@ -34,7 +34,7 @@ function button(text, cls, action) {
 function label(text, input) { const l=el('label',text,'field'); l.append(input); return l; }
 function select(options,value) { const s=el('select'); options.forEach(v=>s.add(new Option(v,v))); s.value=value; return s; }
 function textField(type,value,max) { const i=el('input');i.type=type;i.value=value;if(max)i.maxLength=max;return i; }
-function entry(o,s=state) {return s.entries[o.id] ?? {status:'Considering',shortlisted:seed.has(o.id),notes:''};}
+function entry(o,s=state) {return s.entries[o.id] ?? {status:'Considering',shortlisted:seed.has(o.id),notes:'',needsAction:false,nextAction:''};}
 function validate(s) {
   const object=v=>v && typeof v==='object' && !Array.isArray(v);
   const validDate=d=>typeof d==='string' && (d==='' || (/^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d+'T00:00:00Z').toISOString().startsWith(d)));
@@ -42,7 +42,11 @@ function validate(s) {
   const clean=emptyState();
   for(const [key,v] of Object.entries(s.entries)) {
     if(!validIds.has(key)||!object(v)||!stages.includes(v.status)||typeof v.shortlisted!=='boolean'||typeof v.notes!=='string'||v.notes.length>6000) throw Error('This backup contains an invalid application entry.');
-    clean.entries[key]={status:v.status,shortlisted:v.shortlisted,notes:v.notes};
+    // Backups created before the flag was added have neither of these fields.
+    const {needsAction = false, nextAction = ''} = v;
+    if(typeof needsAction !== 'boolean' || typeof nextAction !== 'string' || nextAction.length > 160)
+      throw Error('This backup contains an invalid action flag.');
+    clean.entries[key]={status:v.status,shortlisted:v.shortlisted,notes:v.notes,needsAction,nextAction};
   }
   for(const [key,ready] of Object.entries(s.materials)) {
     if(!documents.some(d=>d[0]===key)||typeof ready!=='boolean') throw Error('This backup contains an invalid material.');
@@ -81,12 +85,25 @@ function openProgramme(o) {
   shortlist.checked=initial.shortlisted;notes.value=initial.notes;notes.maxLength=6000;notes.rows=3;
   const check=el('label',null,'checkline');check.append(shortlist,document.createTextNode('On my shortlist'));
   const pair=el('div',null,'pair');pair.append(label('Application stage',stage),check);
-  const submit=el('button','Save changes','solid');submit.type='submit';f.append(pair,label('My notes',notes),submit);
+  const flag = textField('checkbox','');
+  flag.checked = initial.needsAction;
+  const flagLabel = el('label',null,'checkline action-check');
+  flagLabel.append(flag, 'Needs action');
+  const nextAction = textField('text', initial.nextAction, 160);
+  nextAction.placeholder = 'What do you need to do?';
+  const task = label('My next step (optional)', nextAction);
+  task.id = 'action-detail';
+  task.hidden = !flag.checked;
+  flag.setAttribute('aria-controls',task.id);
+  flag.onchange = () => { task.hidden = !flag.checked; };
+  const submit=el('button','Save changes','solid');submit.type='submit';
+  f.append(pair,flagLabel,task,label('My notes',notes),submit);
   f.onsubmit=e=>{e.preventDefault();if(write(s=>{
     if(JSON.stringify(entry(o,s))!==JSON.stringify(initial))throw Error('This programme changed in another tab. Reopen it first.');
-    s.entries[o.id]={status:stage.value,shortlisted:shortlist.checked,notes:notes.value};
+    s.entries[o.id]={status:stage.value,shortlisted:shortlist.checked,notes:notes.value,
+      needsAction:flag.checked,nextAction:flag.checked ? nextAction.value.trim() : ''};
   })){dialog.close();notify('Application saved.')}};
-  body.append(f);section('Research fit',o.fit);section('Funding and accommodation',o.funding);section('Eligibility',o.eligibility);section('Call timing',o.timing);section('Next step',o.action);
+  body.append(f);section('Research fit',o.fit);section('Funding and accommodation',o.funding);section('Eligibility',o.eligibility);section('Call timing',o.timing);section('Programme guidance',o.action);
   const links=el('div',null,'sources');o.links.forEach(l=>links.append(linkTo(l.url,l.label)));body.append(links);
 }
 function editMilestone(){
@@ -101,7 +118,7 @@ function editMilestone(){
 }
 function workspace(){
   showDialog('Browser storage','Workspace');
-  body.append(el('p','Your shortlist, stages, notes and milestone are stored in this browser. Export a backup to move them to another device.'));
+  body.append(el('p','Your shortlist, stages, flags, notes and milestone are stored in this browser. Export a backup to move them to another device.'));
   const exportB=button('Export workspace','solid',()=>{
     try {const url=URL.createObjectURL(new Blob([JSON.stringify(read(),null,2)],{type:'application/json'}));const a=el('a');a.href=url;a.download='research-index-workspace.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);}catch(e){notify(e.message)}
   });body.append(exportB,el('h3','Import workspace'),el('p','Choose a backup to preview. Restoring it replaces the workspace in this browser.'));
@@ -109,7 +126,8 @@ function workspace(){
   file.onchange=async()=>{preview.replaceChildren();const f=file.files?.[0];if(!f)return;
     try{if(f.size>1024*1024)throw Error('The file is too large.');const candidate=validate(JSON.parse(await f.text()));
       const count=catalogue.filter(o=>entry(o,candidate).shortlisted).length;
-      preview.append(el('p',count+' shortlisted · '+(candidate.milestone.name||'No milestone')),button('Restore this backup','solid',()=>{
+      const flagged=catalogue.filter(o=>entry(o,candidate).needsAction).length;
+      preview.append(el('p',count+' shortlisted · '+flagged+' flagged · '+(candidate.milestone.name||'No milestone')),button('Restore this backup','solid',()=>{
         try{localStorage.setItem(storeKey,JSON.stringify(candidate));state=candidate;$('#load-error').hidden=true;render();dialog.close();notify('Workspace restored.');}
         catch(e){preview.replaceChildren(el('p','Could not restore. '+e.message));}
       }));
@@ -126,6 +144,11 @@ function indexRow(o) {
   const open = button(o.name, 'programme', () => openProgramme(o));
   if (o.host) open.append(el('span', o.host, 'host'));
   programme.append(open, details);
+  if (current.needsAction) {
+    const action = button(current.nextAction || 'Needs action', 'action-flag', () => openProgramme(o));
+    action.setAttribute('aria-label', 'Needs action for ' + title(o) + (current.nextAction ? '. ' + current.nextAction : ''));
+    programme.append(action);
+  }
 
   const research = el('td', o.researchArea, 'research-area');
   const stage = el('td', current.status, 'stage');
@@ -141,7 +164,23 @@ function indexRow(o) {
   row.append(programme, research, stage, deadline, bookmark);
   return row;
 }
-// Let a shared link open a country without sharing any workspace data.
+// Only the filter choices go in the URL. Action text stays in the workspace.
+function setFilterParam(key,value) {
+  const url = new URL(location.href);
+  if(value) url.searchParams.set(key,value);
+  else url.searchParams.delete(key);
+  history.replaceState(history.state,'',url);
+  updateList();
+}
+function setupActionFilter() {
+  const toggle = $('#actions-only');
+  toggle.setAttribute('aria-pressed',String(new URL(location.href).searchParams.get('action') === '1'));
+  toggle.onclick = () => {
+    const active = toggle.getAttribute('aria-pressed') !== 'true';
+    toggle.setAttribute('aria-pressed',String(active));
+    setFilterParam('action', active ? '1' : '');
+  };
+}
 function setupCountries() {
   const select = $('#country');
   const countries = [...new Set(catalogue.map(o => o.country).filter(Boolean))]
@@ -150,13 +189,7 @@ function setupCountries() {
   const url = new URL(location.href);
   const requested = url.searchParams.get('country');
   select.value = countries.includes(requested) ? requested : '';
-  select.onchange = () => {
-    const current = new URL(location.href);
-    if (select.value) current.searchParams.set('country', select.value);
-    else current.searchParams.delete('country');
-    history.replaceState(history.state, '', current);
-    updateList();
-  };
+  select.onchange = () => setFilterParam('country',select.value);
 }
 function searchText(value) {
   return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
@@ -175,9 +208,13 @@ function updateList() {
     return searchText(searchable.join(' ')).includes(query);
   }));
   const inCategory = matches.filter(o => !selectedCategory || o.category === selectedCategory);
-  const shortlisted = inCategory.filter(o => entry(o).shortlisted);
-  const visible = scope === 'short' ? shortlisted : inCategory;
-  $('#total-count').textContent = inCategory.length;
+  const flagged = inCategory.filter(o => entry(o).needsAction);
+  const filtered = $('#actions-only').getAttribute('aria-pressed') === 'true' ? flagged : inCategory;
+  const shortlisted = filtered.filter(o => entry(o).shortlisted);
+  const visible = scope === 'short' ? shortlisted : filtered;
+  $('#action-count').textContent = scope === 'short'
+    ? flagged.filter(o => entry(o).shortlisted).length : flagged.length;
+  $('#total-count').textContent = filtered.length;
   $('#short-count').textContent = shortlisted.length;
   $('#tally').textContent = visible.length + (visible.length === 1 ? ' record' : ' records');
 
@@ -250,9 +287,14 @@ async function init(){
   const res=await fetch('./catalogue.json?v=5');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
   try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
   setupCountries();
+  setupActionFilter();
   setupCategories();
   stages.forEach(s=>$('#filter').add(new Option(s,s)));
-  $('#filter').onchange=updateList;$('#search').oninput=updateList;
+  const filter = $('#filter');
+  const stage = new URL(location.href).searchParams.get('stage');
+  filter.value = (stage === 'Remaining' || stages.includes(stage)) ? stage : 'All stages';
+  filter.onchange = () => setFilterParam('stage', filter.value === 'All stages' ? '' : filter.value);
+  $('#search').oninput = updateList;
   for(const b of $$('[data-scope]'))b.onclick=()=>{scope=b.dataset.scope;render()};
   $('#workspace-open').onclick=workspace;$('#milestone-open').onclick=editMilestone;$('#dialog-close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}};

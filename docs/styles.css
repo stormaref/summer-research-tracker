@@ -70,8 +70,8 @@ dialog{border:2px solid var(--ink);border-radius:0;background:var(--paper);color
     border-bottom: 1px solid var(--line);
   }
   .index-record td { border: 0; padding: 0; }
-  .index-record .programme-cell { grid-area: 1 / 1; }
-  .index-record .bookmark-cell { grid-area: 1 / 2; }
+  .index-record .programme-cell { grid-area: 1 / 1 / 2 / -1; padding-right: 38px; }
+  .index-record .bookmark-cell { grid-area: 1 / 2; justify-self: end; align-self: start; }
   .index-record .research-area { grid-column: 1 / -1; margin: 6px 0; }
   .index-record .stage { grid-column: 1; max-width: none; }
   .index-record .due { grid-column: 2; text-align: right; }
@@ -89,7 +89,7 @@ dialog{border:2px solid var(--ink);border-radius:0;background:var(--paper);color
   line-height: 1.35;
 }
 .lookup {
-  flex: 1 1 480px;
+  flex: 1 1 448px;
   display: grid;
   grid-template-columns: minmax(130px, 1fr) minmax(125px, 165px) minmax(125px, 160px);
   gap: 8px 14px;
@@ -102,4 +102,59 @@ dialog{border:2px solid var(--ink);border-radius:0;background:var(--paper);color
 @container (max-width: 475px) {
   .lookup { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lookup label:first-child { grid-column: 1 / -1; }
+}
+
+/* Keep action flags independent from both the shortlist and the application stage. */
+.list-options {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+#actions-only, .action-flag {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--red);
+  gap: 7px;
+}
+#actions-only::before, .action-flag::before {
+  content: "";
+  display: inline-block;
+  width: .87em;
+  height: 1em;
+  flex: none;
+  align-self: flex-start;
+  margin-top: .18em;
+  background: currentColor;
+  clip-path: polygon(0 0, 48% 0, 56% 13%, 100% 13%, 100% 65%, 49% 65%, 41% 52%, 13% 52%, 13% 100%, 0 100%);
+}
+#actions-only {
+  padding: 6px 10px;
+  font-size: .9rem;
+  border: 1px solid var(--line);
+  white-space: nowrap;
+}
+#action-count { font: 500 .77rem var(--mono); }
+#actions-only:hover { border-color: var(--red); }
+#actions-only[aria-pressed=true] {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+.action-flag {
+  margin-top: 7px;
+  font-size: .84rem;
+  font-weight: 550;
+  line-height: 1.4;
+  text-align: left;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.action-flag:hover { text-decoration: underline; text-underline-offset: .2em; }
+.action-check { margin-top: 4px; color: var(--red); font-weight: 600; }
+#action-detail[hidden] { display: none; }
+@container (max-width: 400px) {
+  .list-options, .tabs { gap: 5px; }
+  .tabs button, #actions-only { font-size: .81rem; padding: 7px 6px; }
+  .action-flag { font-size: .8rem; }
 }

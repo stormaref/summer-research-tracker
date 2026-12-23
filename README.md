@@ -6,6 +6,7 @@ The 2027 index lists 75 programmes, funding options and potential hosts across 1
 
 Search for a university, researcher or topic. Combine the country, stage and category filters with **Shortlist**. A country selection appears in the URL, so you can bookmark a view such as [Australia](https://stormaref.github.io/summer-research-tracker/?country=Australia#index). Choose **All countries** to clear it.
 
+- Select **Needs action** to see flagged records. Combine it with **Considering** to find untouched leads. Open a record, tick **Needs action**, add an optional next step, and save. Untick it when the task is complete. Flags are independent of the application stage, so a submitted application can still need a reference.
 - Use **Intro requested** when a supervisor needs to approach a host, **Contacted** for inquiries and **Submitted** for completed applications. When a programme has several possible supervisors, track each conversation independently.
 - Use **Remaining** to hide completed applications, first-stage submissions and inquiries already sent. Open **Deadlines** to review shortlisted dates.
 - Open **Workspace** to export a private JSON backup or restore one on another device. Restoring replaces the current workspace. Stages, notes, materials, the milestone and shortlist edits stay in the current browser.
