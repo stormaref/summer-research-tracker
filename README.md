@@ -1,9 +1,13 @@
 # Summer Research Index
 
-A browser-based tracker for 40 AI research visits, internships and summer schools in the 2027 application cycle. Each listing links to its host and records the funding, eligibility and timing available for that opportunity. Selected dates were updated on 20 December 2026.
-
 [Open the tracker on GitHub Pages](https://stormaref.github.io/summer-research-tracker/)
 
-Use the index to find programmes, shortlist opportunities, and record stages and notes. Select **Remaining** to hide completed applications, first-stage submissions and host inquiries already sent. Use **Contacted** to review outreach. The deadline register follows the shortlist. Materials and a configurable milestone track preparation. Open **Workspace** to import or export a personal JSON backup. Edits stay in the current browser and a backup can be moved between devices.
+The 2027 index lists 75 programmes, funding options and potential hosts across 17 countries. Each record links to a programme or research group. A potential host listing does not guarantee an opening or funding.
+
+Search for a university, researcher or topic. Combine the country, stage and category filters with **Shortlist**. A country selection appears in the URL, so you can bookmark a view such as [Australia](https://stormaref.github.io/summer-research-tracker/?country=Australia#index). Choose **All countries** to clear it.
+
+- Use **Intro requested** when a supervisor needs to approach a host, **Contacted** for inquiries and **Submitted** for completed applications. When a programme has several possible supervisors, track each conversation independently.
+- Use **Remaining** to hide completed applications, first-stage submissions and inquiries already sent. Open **Deadlines** to review shortlisted dates.
+- Open **Workspace** to export a private JSON backup or restore one on another device. Restoring replaces the current workspace. Stages, notes, materials, the milestone and shortlist edits stay in the current browser.
 
 GitHub Pages serves the static files in `docs/` from `main`. To preview locally, serve that directory with an HTTP server.

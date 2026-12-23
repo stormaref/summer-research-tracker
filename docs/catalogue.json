@@ -35,7 +35,8 @@
     ],
     "eligibility": "For MSc and PhD students worldwide with relevant academic experience.",
     "category": "Research internships",
-    "researchArea": "Trustworthy ML, learning theory, formal verification"
+    "researchArea": "Trustworthy ML, learning theory, formal verification",
+    "host": "Alexander Marx"
   },
   {
     "id": "P02",
@@ -77,7 +78,8 @@
     ],
     "eligibility": "For doctoral students in computational science enrolled outside Japan throughout the internship.",
     "category": "Research internships",
-    "researchArea": "Foundation models, reasoning, agentic AI"
+    "researchArea": "Foundation models, reasoning, agentic AI",
+    "host": "Mohamed Wahib · Rio Yokota"
   },
   {
     "id": "P03",
@@ -89,12 +91,12 @@
     "type": "Visiting PhD research",
     "sourceGroup": "Published routes",
     "fit": "Masashi Sugiyama’s team develops methods for learning from imperfect information. Research topics include weak supervision and learning with noisy labels.",
-    "duration": "Choose 3–6 months",
+    "duration": "3–12 months",
     "period": "2027 by host agreement; allow about 4 months",
     "deadline": "",
-    "timing": "Rolling host-led arrangement; scheme also permits longer visits.",
+    "timing": "Arrange a collaboration with the host in advance. RIKEN recommends allowing about four months for the entry process.",
     "funding": "Round-trip travel, commuting and fixed accommodation allowances under the trainee scheme. Confirm the visit budget with the host.",
-    "action": "Prepare a research abstract and proposed dates. The home supervisor initiates contact with a RIKEN team.",
+    "action": "The home supervisor contacts the team leader to discuss a collaboration. Prepare the research abstract, responsibilities and proposed dates. Confirm institutional terms with both universities or research centres.",
     "links": [
       {
         "url": "https://aip.riken.jp/aip-osc2-0/",
@@ -109,9 +111,10 @@
         "label": "Leadership / university"
       }
     ],
-    "eligibility": "For enrolled MSc and PhD students with home-supervisor permission and a collaborating host.",
+    "eligibility": "Enrolled graduate students conducting thesis research need a collaborating host and home university permission for the traineeship and travel.",
     "category": "Research visits",
-    "researchArea": "Weak supervision, label noise, statistical learning"
+    "researchArea": "Weak supervision, label noise, statistical learning",
+    "host": "Masashi Sugiyama"
   },
   {
     "id": "P04",
@@ -209,7 +212,8 @@
     ],
     "eligibility": "For foreign PhD students. The host and home adviser develop a joint proposal.",
     "category": "Research visits",
-    "researchArea": "Computational learning theory, online learning, algorithms"
+    "researchArea": "Computational learning theory, online learning, algorithms",
+    "host": "Chien-Yao Wang"
   },
   {
     "id": "P07",
@@ -229,6 +233,10 @@
     "action": "Identify a host before the announced call opens.",
     "links": [
       {
+        "url": "https://www.nims.go.jp/group/da/ryo_tamura/tamura_home_e.html",
+        "label": "Research profile"
+      },
+      {
         "url": "https://www.nims.go.jp/hr-development/internship.html",
         "label": "2027 notice"
       },
@@ -243,7 +251,8 @@
     ],
     "eligibility": "Current PhD students can apply with a materials or AI research host.",
     "category": "Research internships",
-    "researchArea": "Bayesian optimization, materials informatics"
+    "researchArea": "Bayesian optimization, materials informatics",
+    "host": "Ryo Tamura"
   },
   {
     "id": "P08",
@@ -254,7 +263,7 @@
     "city": "Lausanne",
     "type": "Visiting PhD research",
     "sourceGroup": "Published routes",
-    "fit": "Learning theory, optimization, robust ML; host dependent",
+    "fit": "Study how learned visual representations transfer between domains. Confirm which EPFL professor can sponsor the visit.",
     "duration": "Propose 2–6 months",
     "period": "2027, host agreed; allow 4 months for registration",
     "deadline": "",
@@ -262,6 +271,10 @@
     "funding": "EPFL requires at least CHF2,500/month available for housing/meals. Host tops up eligible existing funding; no automatic room or airfare award.",
     "action": "Secure a suitable professor and written funding / housing plan.",
     "links": [
+      {
+        "url": "https://people.epfl.ch/mathieu.salzmann?lang=en",
+        "label": "Research profile"
+      },
       {
         "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/customized-curricula/exchange-doctoral-students/",
         "label": "Visiting doctoral rules"
@@ -273,7 +286,8 @@
     ],
     "eligibility": "External doctoral students need a host, funding and institutional approval.",
     "category": "Research visits",
-    "researchArea": "Learning theory, optimization, robust ML"
+    "researchArea": "Computer vision, domain generalization and robust deep learning",
+    "host": "Mathieu Salzmann"
   },
   {
     "id": "P09",
@@ -499,7 +513,8 @@
     ],
     "eligibility": "For sufficiently advanced PhD students at a foreign university. Confirm eligibility with the host.",
     "category": "Research internships",
-    "researchArea": "Learning theory, online learning, statistics"
+    "researchArea": "Learning theory, online learning, statistics",
+    "host": "Wouter Koolen-Wijkstra"
   },
   {
     "id": "C02",
@@ -533,7 +548,8 @@
     ],
     "eligibility": "For PhD researchers with a strong research background. Funding terms need host confirmation.",
     "category": "Research visits",
-    "researchArea": "Agent safety, LLM reasoning, multi-agent systems"
+    "researchArea": "Agent safety, LLM reasoning, multi-agent systems",
+    "host": "Sahar Abdelnabi"
   },
   {
     "id": "C03",
@@ -619,7 +635,8 @@
     ],
     "eligibility": "External doctoral applicants can arrange a host-led visit. Pay and housing depend on the offer.",
     "category": "Research internships",
-    "researchArea": "Learning theory, statistics, optimization"
+    "researchArea": "Learning theory, statistics, optimization",
+    "host": "Marco Mondelli"
   },
   {
     "id": "C06",
@@ -679,11 +696,12 @@
     ],
     "eligibility": "Graduate students can apply. Financial assistance depends on income and other support.",
     "category": "Research internships",
-    "researchArea": "Computational neuroscience, NeuroAI"
+    "researchArea": "Computational neuroscience, NeuroAI",
+    "host": "Louis Kang · Taro Toyoizumi"
   },
   {
     "id": "C08",
-    "name": "Isaac Newton Institute — AI for Maths participation",
+    "name": "Isaac Newton Institute · Mathematics in a time of change",
     "fullName": "Isaac Newton Institute — AI for Maths participation",
     "label": "Research programme / workshop",
     "country": "United Kingdom",
@@ -691,13 +709,17 @@
     "type": "Research programme / workshop",
     "sourceGroup": "Conditional leads",
     "fit": "Mathematical foundations and AI for mathematics",
-    "duration": "One-month programme announced",
-    "period": "Summer 2027; exact dates to confirm",
+    "duration": "Four weeks",
+    "period": "5–30 July 2027",
     "deadline": "",
-    "timing": "Ordinary programme participation; not Ramanujan visiting studentship.",
+    "timing": "An expression of interest requests a registration alert. Participation and financial support require separate arrangements.",
     "funding": "Organisers may offer lodging/food support to selected participants. No specific first-year PhD package verified for this programme.",
-    "action": "Wait for programme details or request organiser confirmation.",
+    "action": "Check the programme page for registration and financial support.",
     "links": [
+      {
+        "label": "2027 programme",
+        "url": "https://www.newton.ac.uk/event/mai/"
+      },
       {
         "url": "https://www.newton.ac.uk/events/how-to-participate/",
         "label": "How to participate"
@@ -1019,7 +1041,8 @@
     ],
     "eligibility": "Identify a research group and check whether a short academic visit or Recognised Student status applies.",
     "category": "Research visits",
-    "researchArea": "Computer vision, uncertainty and generalization"
+    "researchArea": "Computer vision, uncertainty and generalization",
+    "host": "Philip Torr"
   },
   {
     "id": "V02",
@@ -1045,7 +1068,8 @@
     ],
     "eligibility": "Approach a research group with a short proposal and check the department’s visitor procedure.",
     "category": "Research visits",
-    "researchArea": "Human-centred AI, reliable machine learning"
+    "researchArea": "Human-centred AI, reliable machine learning",
+    "host": "Umang Bhatt · TRACE Lab"
   },
   {
     "id": "V03",
@@ -1071,7 +1095,8 @@
     ],
     "eligibility": "Visiting doctoral researchers may qualify as guests. Eligibility depends on institutional affiliation and guest category.",
     "category": "Research visits",
-    "researchArea": "Statistical learning, robustness and distribution shift"
+    "researchArea": "Statistical learning, robustness and distribution shift",
+    "host": "Fanny Yang"
   },
   {
     "id": "V04",
@@ -1097,7 +1122,8 @@
     ],
     "eligibility": "Independent visiting research students need a willing academic host in the relevant department.",
     "category": "Research visits",
-    "researchArea": "Probabilistic machine learning and computer vision"
+    "researchArea": "Probabilistic machine learning and computer vision",
+    "host": "Yingzhen Li"
   },
   {
     "id": "V05",
@@ -1123,7 +1149,8 @@
     ],
     "eligibility": "The International Visiting Graduate Student route allows research with an eligible host while remaining enrolled at the home university.",
     "category": "Research visits",
-    "researchArea": "Computer vision, interactive annotation and representation learning"
+    "researchArea": "Computer vision, interactive annotation and representation learning",
+    "host": "Sanja Fidler"
   },
   {
     "id": "V06",
@@ -1149,7 +1176,8 @@
     ],
     "eligibility": "Visiting researchers continue a doctorate at their home university and need a UCL supervisor and home support.",
     "category": "Research visits",
-    "researchArea": "Statistical learning, latent variable models and inference"
+    "researchArea": "Statistical learning, latent variable models and inference",
+    "host": "Ricardo Silva"
   },
   {
     "id": "V07",
@@ -1175,7 +1203,8 @@
     ],
     "eligibility": "The International Visiting Graduate Student route requires an academic host and permission from the student’s home university.",
     "category": "Research visits",
-    "researchArea": "Applied mathematics, consensus and neural networks"
+    "researchArea": "Applied mathematics, consensus and neural networks",
+    "host": "Xinzhi Liu"
   },
   {
     "id": "V08",
@@ -1201,6 +1230,1187 @@
     ],
     "eligibility": "Check which route the laboratory accepts for external doctoral researchers.",
     "category": "Research visits",
-    "researchArea": "Computer vision, multimodal and self-supervised learning"
+    "researchArea": "Computer vision, multimodal and self-supervised learning",
+    "host": "Amir Zamir"
+  },
+  {
+    "label": "Visiting doctoral student",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "Allow at least four months for registration if a visa is needed.",
+    "funding": "EPFL requires CHF 2,500 per month for meals and housing. The host must cover any gap after eligible external support. Ask about airfare separately.",
+    "eligibility": "The home doctorate must remain active. Agree on dates and funding with an EPFL professor before registration.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "EPFL",
+    "fullName": "EPFL · École polytechnique fédérale de Lausanne · Pascal Frossard · Visiting doctoral student",
+    "city": "Lausanne",
+    "country": "Switzerland",
+    "id": "V09",
+    "host": "Pascal Frossard",
+    "researchArea": "Geometric robustness, signal processing, computer vision",
+    "fit": "LTS4 studies how small changes to images affect predictions. DeepFool links classification margins to the distance from a decision boundary.",
+    "links": [
+      {
+        "url": "https://people.epfl.ch/pascal.frossard?lang=en",
+        "label": "LTS4 profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/1711.09115",
+        "label": "Geometric robustness"
+      },
+      {
+        "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/customized-curricula/exchange-doctoral-students/",
+        "label": "Visiting doctoral students"
+      }
+    ]
+  },
+  {
+    "label": "Visiting doctoral student",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "Allow at least four months for registration if a visa is needed.",
+    "funding": "EPFL requires CHF 2,500 per month for meals and housing. The host must cover any gap after eligible external support. Ask about airfare separately.",
+    "eligibility": "The home doctorate must remain active. Agree on dates and funding with an EPFL professor before registration.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "EPFL",
+    "fullName": "EPFL · École polytechnique fédérale de Lausanne · Nicolas Flammarion · Visiting doctoral student",
+    "city": "Lausanne",
+    "country": "Switzerland",
+    "id": "V10",
+    "host": "Nicolas Flammarion",
+    "researchArea": "Optimization, learning dynamics and generalization",
+    "fit": "Explore when a model starts to memorize errors and how optimization changes the timing of that transition.",
+    "links": [
+      {
+        "url": "https://www.epfl.ch/labs/tml/",
+        "label": "Theory of Machine Learning"
+      },
+      {
+        "url": "https://proceedings.mlr.press/v162/andriushchenko22a/andriushchenko22a.pdf#page=9",
+        "label": "Sharpness-aware minimization"
+      },
+      {
+        "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/customized-curricula/exchange-doctoral-students/",
+        "label": "Visiting doctoral students"
+      }
+    ]
+  },
+  {
+    "label": "Visiting doctoral student",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "Allow at least four months for registration if a visa is needed.",
+    "funding": "EPFL requires CHF 2,500 per month for meals and housing. The host must cover any gap after eligible external support. Ask about airfare separately.",
+    "eligibility": "The home doctorate must remain active. Agree on dates and funding with an EPFL professor before registration.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "EPFL",
+    "fullName": "EPFL · École polytechnique fédérale de Lausanne · Lenka Zdeborová · Visiting doctoral student",
+    "city": "Lausanne",
+    "country": "Switzerland",
+    "id": "V11",
+    "host": "Lenka Zdeborová",
+    "researchArea": "Statistical physics, high-dimensional inference, learning theory",
+    "fit": "Study generalization in models of high-dimensional classification where the class structure is known.",
+    "links": [
+      {
+        "url": "https://people.epfl.ch/lenka.zdeborova/?lang=en",
+        "label": "Research profile"
+      },
+      {
+        "url": "https://www.epfl.ch/labs/spoc/open-positions/",
+        "label": "SPOC openings"
+      },
+      {
+        "url": "https://proceedings.mlr.press/v119/mignacco20a.html",
+        "label": "Gaussian mixtures"
+      },
+      {
+        "url": "https://www.epfl.ch/education/phd/doctoral-studies-structure/customized-curricula/exchange-doctoral-students/",
+        "label": "Visiting doctoral students"
+      }
+    ]
+  },
+  {
+    "label": "Guest doctorate",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "MCML visitor status carries no published stipend commitment. Ask the host about accommodation, travel and living costs.",
+    "eligibility": "A TUM professor must agree to supervise the visit. An MCML host can request visiting scholar status.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "Technical University of Munich",
+    "fullName": "Technical University of Munich · TUM · Munich Center for Machine Learning · MCML · Reinhard Heckel · Guest doctorate",
+    "city": "Munich",
+    "country": "Germany",
+    "id": "V12",
+    "host": "Reinhard Heckel",
+    "researchArea": "Learning with noisy labels, early stopping, signal processing",
+    "fit": "Compare the training stages that best predict test accuracy with those that make annotation mistakes easiest to detect.",
+    "links": [
+      {
+        "url": "https://mcml.ai/research/groups/heckel/",
+        "label": "MCML group"
+      },
+      {
+        "url": "https://arxiv.org/abs/1910.09055",
+        "label": "Image recognition from raw labels"
+      },
+      {
+        "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/types-of-doctorate/guest-doctorate/",
+        "label": "TUM guest doctorate"
+      },
+      {
+        "url": "https://mcml.ai/research/academic-partners/visiting-scholars/",
+        "label": "MCML visitors"
+      }
+    ]
+  },
+  {
+    "label": "Guest doctorate",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "MCML visitor status carries no published stipend commitment. Ask the host about accommodation, travel and living costs.",
+    "eligibility": "A TUM professor must agree to supervise the visit. An MCML host can request visiting scholar status.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "Technical University of Munich",
+    "fullName": "Technical University of Munich · TUM · Munich Center for Machine Learning · MCML · Xiaoxiang Zhu · Guest doctorate",
+    "city": "Munich",
+    "country": "Germany",
+    "id": "V13",
+    "host": "Xiaoxiang Zhu",
+    "researchArea": "Earth observation, multimodal learning, image segmentation",
+    "fit": "Radar and optical imagery provide different evidence about missing annotations and small objects.",
+    "links": [
+      {
+        "url": "https://mcml.ai/research/groups/zhu/",
+        "label": "MCML group"
+      },
+      {
+        "url": "https://arxiv.org/abs/2405.01217",
+        "label": "CromSS"
+      },
+      {
+        "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/types-of-doctorate/guest-doctorate/",
+        "label": "TUM guest doctorate"
+      },
+      {
+        "url": "https://mcml.ai/research/academic-partners/visiting-scholars/",
+        "label": "MCML visitors"
+      }
+    ]
+  },
+  {
+    "label": "Guest doctorate",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "MCML visitor status carries no published stipend commitment. Ask the host about accommodation, travel and living costs.",
+    "eligibility": "A TUM professor must agree to supervise the visit. An MCML host can request visiting scholar status.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "Technical University of Munich",
+    "fullName": "Technical University of Munich · TUM · Munich Center for Machine Learning · MCML · Stephan Günnemann · Guest doctorate",
+    "city": "Munich",
+    "country": "Germany",
+    "id": "V14",
+    "host": "Stephan Günnemann",
+    "researchArea": "Graph learning, active learning and robustness",
+    "fit": "Use graph structure and model uncertainty to select examples for review when annotations are expensive.",
+    "links": [
+      {
+        "url": "https://mcml.ai/research/groups/guennemann/",
+        "label": "MCML group"
+      },
+      {
+        "url": "https://www.cs.cit.tum.de/en/daml/graph-active-learning/",
+        "label": "Graph active learning"
+      },
+      {
+        "url": "https://www.gs.tum.de/en/gs/path-to-a-doctorate/types-of-doctorate/guest-doctorate/",
+        "label": "TUM guest doctorate"
+      },
+      {
+        "url": "https://mcml.ai/research/academic-partners/visiting-scholars/",
+        "label": "MCML visitors"
+      }
+    ]
+  },
+  {
+    "label": "Doctoral research internship",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Follow the group instructions for external PhD students. Prepare a CV, transcript and a short explanation of the research connection.",
+    "name": "ETH Zurich",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "id": "V15",
+    "host": "Celestine Mendler-Dünner",
+    "researchArea": "Performative prediction, feedback and learning dynamics",
+    "fit": "Study how model decisions change the examples used in subsequent training rounds.",
+    "fullName": "ETH Zurich · Celestine Mendler-Dünner · Doctoral research internship",
+    "links": [
+      {
+        "url": "https://dia.inf.ethz.ch/",
+        "label": "Dynamics in AI"
+      },
+      {
+        "url": "https://proceedings.mlr.press/v119/perdomo20a.html",
+        "label": "Performative prediction"
+      },
+      {
+        "url": "https://ethz.ch/en/studies/non-degree-courses/project/alternatives.html",
+        "label": "ETH guest options"
+      }
+    ]
+  },
+  {
+    "label": "SIPLAB visitor portal",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Use the portal for a visiting PhD application. Prepare a CV, transcripts, two reference contacts and a project link. A funding inquiry is a separate step.",
+    "name": "ETH Zurich",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "id": "V16",
+    "host": "Christian Holz",
+    "researchArea": "Sensing, human-computer interaction, robust signal learning",
+    "fit": "The Sensing, Interaction & Perception Lab studies how to infer information from sensor data, including periodic signals affected by movement.",
+    "fullName": "ETH Zurich · Christian Holz · SIPLAB visitor portal",
+    "links": [
+      {
+        "url": "https://siplab.org/join-us",
+        "label": "Visit instructions"
+      },
+      {
+        "url": "https://apply.siplab.org/",
+        "label": "SIPLAB portal"
+      },
+      {
+        "url": "https://proceedings.mlr.press/v235/demirel24b.html",
+        "label": "Periodic signals"
+      },
+      {
+        "url": "https://ethz.ch/en/studies/non-degree-courses/project/alternatives.html",
+        "label": "ETH guest options"
+      }
+    ]
+  },
+  {
+    "label": "Global Research Program (GRP)",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Published routes",
+    "duration": "At least six weeks",
+    "period": "1 June–30 September 2027",
+    "deadline": "2027-03-31",
+    "timing": "Online applications run from 20 January to 31 March 2027. Secure mentor agreement first.",
+    "funding": "The programme waives tuition and application fees. Confirm any additional support for lodging, travel, insurance and living expenses before committing.",
+    "eligibility": "Check academic standing, English evidence, references and home enrolment against the 2027 call.",
+    "action": "Send a CV and research proposal to the mentor. After the mentor confirms the placement with the international office, complete the online application.",
+    "name": "Tsinghua University",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V17",
+    "host": "Yue Gao",
+    "researchArea": "Hypergraph learning, multimedia and visual representation",
+    "fit": "The Intelligent Media and Cognition Lab studies relationships among groups of images. Its listing appears in the 2027 Global Research Program mentor catalogue.",
+    "fullName": "Tsinghua University · Yue Gao · Global Research Program (GRP)",
+    "links": [
+      {
+        "url": "https://www.tsinghua.edu.cn/gjhz/info/1202/2704.htm",
+        "label": "2027 call"
+      },
+      {
+        "url": "https://www.tsinghua.edu.cn/__local/7/07/3A/6404026033620311A8D0437D9CF_96A70320_5AB37.pdf#page=17",
+        "label": "Mentor list · Lab 65"
+      },
+      {
+        "url": "https://www.thss.tsinghua.edu.cn/en/info/1048/1038.htm",
+        "label": "Research profile"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Ask the group whether a short doctoral visit is available and which registration and funding route applies. Check the programme mentor list before relying on GRP support.",
+    "name": "Tsinghua University",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V18",
+    "host": "Quanming Yao",
+    "researchArea": "Robust learning, automated machine learning and graph learning",
+    "fit": "Co-teaching studies how two models can help each other learn when labels are unreliable.",
+    "fullName": "Tsinghua University · Quanming Yao · Potential host",
+    "links": [
+      {
+        "url": "https://web.ee.tsinghua.edu.cn/yaoquanming/en/index.htm",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://lars-group.github.io/",
+        "label": "LARS group"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/a19744e268754fb0148b017647355b7b-Paper.pdf",
+        "label": "Co-teaching"
+      }
+    ]
+  },
+  {
+    "label": "Shenzhen International Graduate School",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Ask the group whether a short doctoral visit is available and which registration and funding route applies. Check the programme mentor list before relying on GRP support.",
+    "name": "Tsinghua University",
+    "city": "Shenzhen",
+    "country": "China",
+    "id": "V19",
+    "host": "Shu-Tao Xia",
+    "researchArea": "Open-set label noise and robust visual learning",
+    "fit": "Study how to separate examples outside the training classes from unusual examples that belong to those classes.",
+    "fullName": "Tsinghua University · Shu-Tao Xia · Shenzhen International Graduate School",
+    "links": [
+      {
+        "url": "https://www.sigs.tsinghua.edu.cn/xst_en/main.psp",
+        "label": "Shenzhen faculty profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/1804.00092",
+        "label": "Open-set learning"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Ask the group whether a short doctoral visit is available and which registration and funding route applies. Check the programme mentor list before relying on GRP support.",
+    "name": "Tsinghua University",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V20",
+    "host": "Hongning Wang",
+    "researchArea": "Learning from crowds, information retrieval and feedback",
+    "fit": "CoNAL models errors that annotators share and errors specific to one annotator.",
+    "fullName": "Tsinghua University · Hongning Wang · Potential host",
+    "links": [
+      {
+        "url": "https://www.cs.tsinghua.edu.cn/csen/info/1313/4406.htm",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/2012.13052",
+        "label": "CoNAL"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask about host support for travel, housing and living costs. Scholarship eligibility depends on the programme and institutional agreements.",
+    "eligibility": "Check the short-term route with the department. The usual Senior Visiting Student programme lasts an academic year.",
+    "action": "Follow the group recruitment instructions and ask which route supports visiting doctoral researchers.",
+    "name": "Peking University",
+    "fullName": "Peking University · PKU · Yisen Wang · Potential host",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V21",
+    "host": "Yisen Wang",
+    "researchArea": "Robust machine learning, label noise and generalization",
+    "fit": "Explore how training objectives affect the distinction between unfamiliar images and incorrectly labelled examples.",
+    "links": [
+      {
+        "url": "https://www.ai.pku.edu.cn/en/info/1409/1832.htm",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://yisenwang.github.io/recruit.html",
+        "label": "Group instructions"
+      },
+      {
+        "url": "https://arxiv.org/abs/1804.00092",
+        "label": "Open-set learning"
+      },
+      {
+        "url": "https://www.isd.pku.edu.cn/en/detail.php?id=536",
+        "label": "Visiting student rules"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask about host support for travel, housing and living costs. Scholarship eligibility depends on the programme and institutional agreements.",
+    "eligibility": "Check the short-term route with the department. The usual Senior Visiting Student programme lasts an academic year.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "Peking University",
+    "fullName": "Peking University · PKU · Yuqing Kong · Potential host",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V22",
+    "host": "Yuqing Kong",
+    "researchArea": "Information theory, mechanism design and learning from crowds",
+    "fit": "Max-MIG uses mutual information to learn from multiple sources. Correlated errors raise questions about the value of additional evidence.",
+    "links": [
+      {
+        "url": "https://cfcs.pku.edu.cn/yuqkong/",
+        "label": "Research profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/1905.13436",
+        "label": "Max-MIG"
+      },
+      {
+        "url": "https://www.isd.pku.edu.cn/en/detail.php?id=536",
+        "label": "Visiting student rules"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask about host support for travel, housing and living costs. Scholarship eligibility depends on the programme and institutional agreements.",
+    "eligibility": "Check the short-term route with the department. The usual Senior Visiting Student programme lasts an academic year.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "Peking University",
+    "fullName": "Peking University · PKU · Yizhou Wang · Potential host",
+    "city": "Beijing",
+    "country": "China",
+    "id": "V23",
+    "host": "Yizhou Wang",
+    "researchArea": "Computer vision, visual reasoning and learning from crowds",
+    "fit": "Study when multiple views of an image reveal visual details that human annotators consistently miss.",
+    "links": [
+      {
+        "url": "https://cfcs.pku.edu.cn/wangyizhou/",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/1905.13436",
+        "label": "Max-MIG"
+      },
+      {
+        "url": "https://www.isd.pku.edu.cn/en/detail.php?id=536",
+        "label": "Visiting student rules"
+      }
+    ]
+  },
+  {
+    "label": "Shenzhen · SECE",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "The 2026 programme is a precedent. The 2027 schedule and financial terms need confirmation.",
+    "funding": "Ask about host support for travel, housing and living costs. Scholarship eligibility depends on the programme and institutional agreements.",
+    "eligibility": "Confirm graduate visitor eligibility with the School of Electronic and Computer Engineering.",
+    "action": "Check for a new call and ask whether the supervisor will review a CV and research proposal.",
+    "name": "Peking University",
+    "fullName": "Peking University · PKU · Jie Chen · Shenzhen · SECE",
+    "city": "Shenzhen",
+    "country": "China",
+    "id": "V24",
+    "host": "Jie Chen",
+    "researchArea": "Visual representation learning and computer vision",
+    "fit": "Explore how pretrained representations can identify difficult images before fitting a classifier.",
+    "links": [
+      {
+        "url": "https://www.ece.pku.edu.cn/en/info/1070/1304.htm",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://www.ece.pku.edu.cn/en/info/1030/1377.htm",
+        "label": "Previous SECE call · 2026"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "name": "KTH Royal Institute of Technology",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "id": "V25",
+    "host": "Hossein Azizpour",
+    "researchArea": "Computer vision, uncertainty and representation learning",
+    "fit": "Compare how uncertainty models and consistency across image transformations handle rare features and incorrect labels.",
+    "fullName": "KTH Royal Institute of Technology · Hossein Azizpour · Potential host",
+    "links": [
+      {
+        "url": "https://www.kth.se/profile/azizpour/",
+        "label": "KTH profile"
+      },
+      {
+        "url": "https://www.csc.kth.se/~azizpour/",
+        "label": "Research group"
+      },
+      {
+        "url": "https://openreview.net/forum?id=7wA65zL3B3",
+        "label": "Learning with noisy labels"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "3–12 months",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Check the supervisor’s guidance and agree on a research question. Confirm fees and the departmental deadline for the proposed start date.",
+    "country": "United Kingdom",
+    "name": "University College London",
+    "fullName": "University College London · UCL · François-Xavier Briol · Potential host",
+    "city": "London",
+    "id": "V26",
+    "host": "François-Xavier Briol",
+    "researchArea": "Statistical machine learning, uncertainty and distribution shift",
+    "fit": "Study whether controlling average risk under distribution shift also improves performance for rare groups.",
+    "links": [
+      {
+        "url": "https://fxbriol.github.io/supervision/",
+        "label": "Visitor guidance"
+      },
+      {
+        "url": "https://www.ucl.ac.uk/study/international/study-abroad-and-exchange/visiting-research-students",
+        "label": "UCL visiting research students"
+      }
+    ]
+  },
+  {
+    "label": "Research internship",
+    "type": "Research internship",
+    "category": "Research internships",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Check the lab instructions and the CISPA portal for a funded internship with suitable dates.",
+    "name": "CISPA · CRISTAL Lab",
+    "city": "Saarbrücken",
+    "country": "Germany",
+    "id": "V27",
+    "host": "Cristina Gârbacea",
+    "researchArea": "Trustworthy AI, evaluation and human preferences",
+    "fit": "Study how differences in human preferences affect evaluations of models trained with human feedback.",
+    "fullName": "CISPA · CRISTAL Lab · Cristina Gârbacea · Research internship",
+    "links": [
+      {
+        "url": "https://cristinagarbacea.com/cristal/",
+        "label": "CRISTAL instructions"
+      },
+      {
+        "url": "https://cispa.de/en/people/c01gega",
+        "label": "CISPA profile"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Discuss a short project, dates and financial support with the host before applying.",
+    "country": "United Kingdom",
+    "name": "University of Bristol",
+    "city": "Bristol",
+    "id": "V28",
+    "host": "Wei-Hong Li",
+    "researchArea": "Few-shot learning, domain adaptation and computer vision",
+    "fit": "Test whether adapters transfer visual features to new domains when only a handful of examples are available.",
+    "fullName": "University of Bristol · Wei-Hong Li · Potential host",
+    "links": [
+      {
+        "url": "https://weihongli-ac.github.io/recruiting.html",
+        "label": "Visiting PhD instructions"
+      },
+      {
+        "url": "https://arxiv.org/abs/2107.00358",
+        "label": "Task-specific adapters"
+      }
+    ]
+  },
+  {
+    "label": "Internship host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Discuss supervision and funding with the lab. Track the formal MyMila application on the Mila research internships record.",
+    "name": "Mila · Concordia University",
+    "city": "Montréal",
+    "country": "Canada",
+    "id": "V29",
+    "host": "Eugene Belilovsky",
+    "researchArea": "Continual learning, representation forgetting and efficient training",
+    "fit": "Probe whether a learned representation retains features when performance on an earlier task drops.",
+    "fullName": "Mila · Concordia University · Eugene Belilovsky · Internship host",
+    "links": [
+      {
+        "url": "https://eugenium.github.io/join/",
+        "label": "Group guidance"
+      },
+      {
+        "url": "https://mila.quebec/en/directory/eugene-belilovsky",
+        "label": "Mila profile"
+      },
+      {
+        "url": "https://mila.quebec/en/prospective-students/research-internships",
+        "label": "Mila internships"
+      }
+    ]
+  },
+  {
+    "label": "Potential co-supervisor",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Check the STEP award terms for eligible travel and living support. A host discussion carries no funding commitment.",
+    "eligibility": "Check the STEP country, subject and enrolment requirements. ICTP handles host assignment.",
+    "action": "Discuss the project with the prospective co-supervisor. Track the two parts of the application in the STEP programme record.",
+    "name": "ICTP · STEP",
+    "city": "Trieste",
+    "country": "Italy",
+    "id": "V30",
+    "host": "Jean Barbier",
+    "researchArea": "High-dimensional inference and statistical learning theory",
+    "fit": "Study how neural networks discover features and the limits of learning in high dimensions.",
+    "fullName": "ICTP · STEP · Jean Barbier · Potential co-supervisor",
+    "links": [
+      {
+        "url": "https://jeanbarbier.github.io/group/",
+        "label": "Research group"
+      },
+      {
+        "url": "https://www.ictp.it/opportunity/ictpiaea-sandwich-training-education-programme",
+        "label": "STEP programme"
+      }
+    ]
+  },
+  {
+    "label": "Potential co-supervisor",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Check the STEP award terms for eligible travel and living support. A host discussion carries no funding commitment.",
+    "eligibility": "Check the STEP country, subject and enrolment requirements. ICTP handles host assignment.",
+    "action": "Discuss the project with the prospective co-supervisor. Track the two parts of the application in the STEP programme record.",
+    "name": "ICTP · STEP",
+    "city": "Trieste",
+    "country": "Italy",
+    "id": "V31",
+    "host": "Matteo Marsili",
+    "researchArea": "Statistical physics, information theory and representations",
+    "fit": "Study which distinctions a neural representation preserves as the resolution of its hidden states changes.",
+    "fullName": "ICTP · STEP · Matteo Marsili · Potential co-supervisor",
+    "links": [
+      {
+        "url": "https://www.ictp.it/member/matteo-marsili",
+        "label": "ICTP profile"
+      },
+      {
+        "url": "https://arxiv.org/abs/1710.11324",
+        "label": "Resolution and relevance"
+      },
+      {
+        "url": "https://www.ictp.it/opportunity/ictpiaea-sandwich-training-education-programme",
+        "label": "STEP programme"
+      }
+    ]
+  },
+  {
+    "label": "Exchange or study abroad research",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "3–12 months",
+    "period": "Flexible start dates throughout the year",
+    "deadline": "",
+    "timing": "Apply at least 12 weeks before the intended start date.",
+    "funding": "Host faculties typically waive study abroad research tuition. Confirm the waiver and ask separately about living costs and travel.",
+    "eligibility": "Enrolment in a recognised overseas research degree, relevant research, English evidence and written supervisor agreement are required.",
+    "action": "Agree on a project and secure written support from a temporary supervisor before applying. Check English documentation with the graduate research office.",
+    "country": "Australia",
+    "name": "University of Melbourne",
+    "city": "Melbourne",
+    "id": "AU01",
+    "host": "Mingming Gong",
+    "researchArea": "Causal representation learning, domain adaptation and label noise",
+    "fit": "His work on part-dependent label noise links annotation errors to features within an image. Which features remain reliable when the environment changes?",
+    "fullName": "University of Melbourne · Mingming Gong · Exchange or study abroad research",
+    "links": [
+      {
+        "url": "https://ms.unimelb.edu.au/people/profile?id=2618",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2020/hash/5607fe8879e4fd269e88387e8cb30b7e-Abstract.html",
+        "label": "Part-dependent label noise"
+      },
+      {
+        "url": "https://study.unimelb.edu.au/how-to-apply/international-exchange-and-study-abroad/research-program",
+        "label": "Research visit rules and fees"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Check whether the school accepts short visits from doctoral students enrolled overseas.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "University of Sydney",
+    "city": "Sydney",
+    "id": "AU02",
+    "host": "Tongliang Liu",
+    "researchArea": "Trustworthy machine learning, representation learning and learning theory",
+    "fit": "Work on real human label errors and part-dependent noise connects image recognition to broader questions of generalization and robustness.",
+    "fullName": "University of Sydney · Tongliang Liu · Potential host",
+    "links": [
+      {
+        "url": "https://profiles.sydney.edu.au/tongliang.liu",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://papers.neurips.cc/paper_files/paper/2020/hash/5607fe8879e4fd269e88387e8cb30b7e-Abstract.html",
+        "label": "Part-dependent label noise"
+      }
+    ]
+  },
+  {
+    "label": "Exchange or study abroad research",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "3–12 months",
+    "period": "Flexible start dates throughout the year",
+    "deadline": "",
+    "timing": "Apply at least 12 weeks before the intended start date.",
+    "funding": "Host faculties typically waive study abroad research tuition. Confirm the waiver and ask separately about living costs and travel.",
+    "eligibility": "Enrolment in a recognised overseas research degree, relevant research, English evidence and written supervisor agreement are required.",
+    "action": "Agree on a project and secure written support from a temporary supervisor before applying. Check English documentation with the graduate research office.",
+    "country": "Australia",
+    "name": "University of Melbourne",
+    "city": "Melbourne",
+    "id": "AU03",
+    "host": "James Bailey",
+    "researchArea": "Data mining, open-set learning and machine learning",
+    "fit": "His work on open-set noisy labels uses iterative learning to handle images outside the expected classes. A related question is how to retain rare examples from known classes.",
+    "fullName": "University of Melbourne · James Bailey · Exchange or study abroad research",
+    "links": [
+      {
+        "url": "https://cis.unimelb.edu.au/research/artificial-intelligence/people",
+        "label": "AI research group"
+      },
+      {
+        "url": "https://people.eng.unimelb.edu.au/baileyj/papers/CVPR2018_Noise_label.pdf",
+        "label": "Open-set noisy labels"
+      },
+      {
+        "url": "https://study.unimelb.edu.au/how-to-apply/international-exchange-and-study-abroad/research-program",
+        "label": "Research visit rules and fees"
+      }
+    ]
+  },
+  {
+    "label": "PhD research study abroad",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "1–4 research quarters",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "Agree on a research quarter with UQ and the home institution.",
+    "funding": "UQ charges tuition and overseas student health cover on this route. Graduate Research School scholarships exclude study abroad students. Ask about an exchange agreement or outside funding.",
+    "eligibility": "Overseas doctoral enrolment, a UQ adviser and support from the home supervisor are required.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "University of Queensland",
+    "fullName": "University of Queensland · UQ · Miao Xu · PhD research study abroad",
+    "city": "Brisbane",
+    "id": "AU04",
+    "host": "Miao Xu",
+    "researchArea": "Weak supervision, robust learning and noisy data",
+    "fit": "Co-teaching uses two neural networks to select training examples for each other. Investigate how this affects what a model learns about minority classes.",
+    "links": [
+      {
+        "url": "https://about.uq.edu.au/experts/26509",
+        "label": "UQ profile"
+      },
+      {
+        "url": "https://study.uq.edu.au/study-options/phd-mphil-professional-doctorate/mobility/study-abroad-phds",
+        "label": "Research study abroad"
+      },
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/a19744e268754fb0148b017647355b7b-Paper.pdf",
+        "label": "Co-teaching"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Check whether the school accepts short visits from doctoral students enrolled overseas.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "Adelaide University",
+    "city": "Adelaide",
+    "id": "AU05",
+    "host": "Qi Wu",
+    "researchArea": "Vision and language, multimodal learning and contrastive learning",
+    "fit": "Jo-SRC uses contrastive learning to handle noisy labels. A related problem is whether language offers independent evidence for ambiguous images.",
+    "fullName": "Adelaide University · Qi Wu · Potential host",
+    "links": [
+      {
+        "url": "https://researchers.adelaide.edu.au/profile/qi.wu01",
+        "label": "Research profile and publications"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Check whether the school accepts short visits from doctoral students enrolled overseas.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "Australian National University",
+    "fullName": "Australian National University · ANU · Liang Zheng · Potential host",
+    "city": "Canberra",
+    "id": "AU06",
+    "host": "Liang Zheng",
+    "researchArea": "Computer vision, domain adaptation and image retrieval",
+    "fit": "Explore how visual features transfer across camera styles and how performance changes for uncommon viewpoints.",
+    "links": [
+      {
+        "url": "https://comp.anu.edu.au/people/liang-zheng/",
+        "label": "School of Computing"
+      },
+      {
+        "url": "https://researchportalplus.anu.edu.au/en/publications/camera-style-adaptation-for-person-re-identification/",
+        "label": "Camera style adaptation"
+      }
+    ]
+  },
+  {
+    "label": "Research Practicum",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "3–12 months",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "The practicum lists an AUD 330 application fee. Check tuition for the proposed term and whether the group offers support for living costs and travel.",
+    "eligibility": "Secure a UNSW supervisor. Check the GPA equivalence and English requirements applicable to overseas students.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "UNSW Sydney",
+    "fullName": "UNSW Sydney · University of New South Wales · Piotr Koniusz · Research Practicum",
+    "city": "Sydney",
+    "id": "AU07",
+    "host": "Piotr Koniusz",
+    "researchArea": "Few-shot learning, domain adaptation and incremental learning",
+    "fit": "Study how label propagation and visual prototypes work when few examples represent each class.",
+    "links": [
+      {
+        "url": "https://www.unsw.edu.au/staff/piotr-karol-koniusz",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://www.unsw.edu.au/study/international-students/study-abroad",
+        "label": "Research Practicum"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Check whether the school accepts short visits from doctoral students enrolled overseas.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "Monash University",
+    "city": "Melbourne",
+    "id": "AU08",
+    "host": "Jianfei Cai",
+    "researchArea": "Weakly supervised vision, segmentation and domain generalization",
+    "fit": "Study how the quality of web supervision affects transfer to new image domains and which objects remain difficult to segment.",
+    "fullName": "Monash University · Jianfei Cai · Potential host",
+    "links": [
+      {
+        "url": "https://research.monash.edu/en/persons/jianfei-cai/",
+        "label": "Faculty profile"
+      },
+      {
+        "url": "https://research.monash.edu/en/publications/visual-recognition-by-learning-from-web-data-via-weakly-supervise/",
+        "label": "Learning from web data"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Group of Eight · Australia",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Check whether the school accepts short visits from doctoral students enrolled overseas.",
+    "action": "Confirm supervision, the visitor category, fees and funding for travel and living costs before making arrangements.",
+    "country": "Australia",
+    "name": "University of Western Australia",
+    "fullName": "University of Western Australia · UWA · Ajmal Mian · Potential host",
+    "city": "Perth",
+    "id": "AU09",
+    "host": "Ajmal Mian",
+    "researchArea": "Computer vision, machine learning and robotics",
+    "fit": "Study representation learning for visual perception under changes in viewpoint or sensing conditions.",
+    "links": [
+      {
+        "url": "https://research-repository.uwa.edu.au/en/persons/ajmal-mian/",
+        "label": "Research profile"
+      }
+    ]
+  },
+  {
+    "label": "Potential host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Check the availability notice and department guidance before seeking an introduction.",
+    "country": "United Kingdom",
+    "name": "University of Cambridge",
+    "city": "Cambridge",
+    "id": "V32",
+    "host": "Ferenc Huszár",
+    "researchArea": "Learning theory, regularization and calibration",
+    "fit": "Explore how regularization affects the relationship between accuracy and confidence.",
+    "fullName": "University of Cambridge · Ferenc Huszár · Potential host",
+    "links": [
+      {
+        "url": "https://www.inference.vc/about/",
+        "label": "Availability"
+      },
+      {
+        "url": "https://www.cst.cam.ac.uk/people/fh277",
+        "label": "Cambridge profile"
+      },
+      {
+        "url": "https://www.cst.cam.ac.uk/local/arrivals/hosts/",
+        "label": "Host guidance"
+      }
+    ]
+  },
+  {
+    "label": "Internship host",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Research groups",
+    "duration": "By agreement with the host",
+    "period": "2027, subject to host availability",
+    "deadline": "",
+    "timing": "No published deadline confirmed for a short visit.",
+    "funding": "Ask whether the lab can cover travel and living costs, and whether any visitor fees apply.",
+    "eligibility": "Confirm that the group can host an external doctoral student.",
+    "action": "Check the list of available supervisors on the MyMila internship form.",
+    "name": "Mila · Université de Montréal",
+    "city": "Montréal",
+    "country": "Canada",
+    "id": "V33",
+    "host": "Irina Rish",
+    "researchArea": "Robustness, generalization and distribution shift",
+    "fit": "Study how models generalize when the testing environment differs from the data seen in training.",
+    "fullName": "Mila · Université de Montréal · Irina Rish · Internship host",
+    "links": [
+      {
+        "url": "https://mila.quebec/en/directory/irina-rish",
+        "label": "Mila profile"
+      },
+      {
+        "url": "https://mila.quebec/en/prospective-students/research-internships",
+        "label": "Internship instructions"
+      }
+    ]
+  },
+  {
+    "id": "S01",
+    "name": "Oxford · Omar Khayyam of Iran Scholarship",
+    "fullName": "University of Oxford · Linacre College · MSc in Advanced Computer Science",
+    "label": "One-year master’s scholarship",
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "type": "Master’s degree",
+    "category": "Degree scholarships",
+    "sourceGroup": "Published routes",
+    "duration": "One academic year",
+    "period": "2027–28",
+    "deadline": "2027-01-06",
+    "researchArea": "Advanced computer science, machine learning and AI",
+    "fit": "The scholarship is open across disciplines. The date here is for the MSc in Advanced Computer Science, a separate option from a doctoral visit.",
+    "timing": "The MSc application closes at noon UK time on 6 January 2027. Other courses have their own funding deadlines.",
+    "funding": "Linacre considers eligible applicants through their Oxford course application. Check the award terms with the college.",
+    "eligibility": "The scholarship supports a student from Iran on a one-year master’s course. Confirm prior degree and concurrent enrolment rules with Oxford.",
+    "action": "Check eligibility before applying for the MSc by the course funding deadline.",
+    "links": [
+      {
+        "label": "Linacre College",
+        "url": "https://www.linacre.ox.ac.uk/news/the-omar-khayyam-of-iran-scholarship"
+      },
+      {
+        "label": "MSc admissions",
+        "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science"
+      }
+    ]
   }
 ]

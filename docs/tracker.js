@@ -2,7 +2,7 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const storeKey = 'summer-research-index:2027:v1';
 const format = 'research-index-2027';
-const stages = ['Considering','Drafting','Preparing','Checking eligibility','Monitoring opening','Ready','Contacted','Part I submitted','Submitted','Accepted','Declined','Closed'];
+const stages = ['Considering','Drafting','Preparing','Checking eligibility','Monitoring opening','Ready','Intro requested','On hold','Contacted','Part I submitted','Submitted','Accepted','Declined','Closed'];
 const outcomes = ['Awaiting response','Accepted','Not accepted','Other decision'];
 const terminal = ['Submitted','Accepted','Declined','Closed'];
 const seed = new Set(['P01','P02','P03','P05','P10','P14','C07']);
@@ -14,8 +14,8 @@ const documents = [
   ['reference','Recommendation letter','Referee, submission route and due date.'],
   ['english','English proficiency evidence','A test score or an alternative accepted by the host.']
 ];
-const cutoffs = {C07:'2027-01-08T00:00:00Z',P14:'2027-01-29T22:59:00Z',P10:'2027-01-31T21:59:00Z',P02:'2027-02-08T03:00:00Z',P13:'2027-02-11T22:59:00Z'};
-const clocks = {C07:'09:00 JST',P14:'23:59 CET',P10:'23:59 Finnish time',P02:'12:00 JST',P13:'23:59 CET'};
+const cutoffs = {S01:'2027-01-06T12:00:00Z',C07:'2027-01-08T00:00:00Z',P14:'2027-01-29T22:59:00Z',P10:'2027-01-31T21:59:00Z',P02:'2027-02-08T03:00:00Z',P13:'2027-02-11T22:59:00Z'};
+const clocks = {S01:'12:00 UK time',C07:'09:00 JST',P14:'23:59 CET',P10:'23:59 Finnish time',P02:'12:00 JST',P13:'23:59 CET'};
 const dateFmt = new Intl.DateTimeFormat('en-GB',{day:'2-digit',month:'short',timeZone:'UTC'});
 const dateText = date => date ? dateFmt.format(new Date(date+'T12:00:00Z')) : 'Open timing';
 const emptyState = () => ({format,version:1,entries:{},materials:{},milestone:{name:'',date:'',status:'Awaiting response'}});
@@ -71,8 +71,9 @@ function locationText(o) {
   if (!o.city && !o.country) return 'Location to be announced';
   return [o.city || 'City to be announced', o.country].filter(Boolean).join(', ');
 }
+function title(o) { return o.host ? o.name + ' · ' + o.host : o.name; }
 function openProgramme(o) {
-  showDialog('Programme record',o.name);
+  showDialog('Programme record',title(o));
   body.append(el('p',locationText(o)+' / '+o.label,'record-meta'));
   const facts=el('dl',null,'facts');
   for(const [k,v] of [['Category',o.category],['Research area',o.researchArea],['Listing',o.sourceGroup],['Apply by',dayLine(o)],['Duration',o.duration],['Visit window',o.period]]){facts.append(el('dt',k),el('dd',v));}body.append(facts);
@@ -115,14 +116,16 @@ function workspace(){
     }catch(e){preview.textContent='Could not import. '+e.message;}
   };
 }
-function ordered(list) {return [...list].sort((a,b)=>(a.deadline||'9999').localeCompare(b.deadline||'9999') || a.name.localeCompare(b.name));}
+function ordered(list) {return [...list].sort((a,b)=>(a.deadline||'9999').localeCompare(b.deadline||'9999') || title(a).localeCompare(title(b)));}
 function indexRow(o) {
   const current = entry(o);
   const row = el('tr', null, 'index-record');
   const programme = el('td', null, 'programme-cell');
   const details = el('small', null, 'sub');
   details.append(el('span', locationText(o), 'location'), ' · ' + o.label);
-  programme.append(button(o.name, 'programme', () => openProgramme(o)), details);
+  const open = button(o.name, 'programme', () => openProgramme(o));
+  if (o.host) open.append(el('span', o.host, 'host'));
+  programme.append(open, details);
 
   const research = el('td', o.researchArea, 'research-area');
   const stage = el('td', current.status, 'stage');
@@ -132,22 +135,44 @@ function indexRow(o) {
     const latest = entry(o, s);
     s.entries[o.id] = {...latest, shortlisted: !latest.shortlisted};
   }));
-  star.setAttribute('aria-label', current.shortlisted ? 'Remove ' + o.name + ' from shortlist' : 'Shortlist ' + o.name);
+  star.setAttribute('aria-label', current.shortlisted ? 'Remove ' + title(o) + ' from shortlist' : 'Shortlist ' + title(o));
   star.setAttribute('aria-pressed', String(current.shortlisted));
   bookmark.append(star);
   row.append(programme, research, stage, deadline, bookmark);
   return row;
 }
+// Let a shared link open a country without sharing any workspace data.
+function setupCountries() {
+  const select = $('#country');
+  const countries = [...new Set(catalogue.map(o => o.country).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, 'en'));
+  for (const country of countries) select.add(new Option(country, country));
+  const url = new URL(location.href);
+  const requested = url.searchParams.get('country');
+  select.value = countries.includes(requested) ? requested : '';
+  select.onchange = () => {
+    const current = new URL(location.href);
+    if (select.value) current.searchParams.set('country', select.value);
+    else current.searchParams.delete('country');
+    history.replaceState(history.state, '', current);
+    updateList();
+  };
+}
+function searchText(value) {
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+}
 function updateList() {
-  const query = $('#search').value.trim().toLowerCase();
+  const query = searchText($('#search').value.trim());
+  const country = $('#country').value;
   const stage = $('#filter').value;
   const matches = ordered(catalogue.filter(o => {
+    if (country && o.country !== country) return false;
     const current = entry(o).status;
     if (stage === 'Remaining') {
       if (terminal.includes(current) || ['Contacted', 'Part I submitted'].includes(current)) return false;
     } else if (stage !== 'All stages' && current !== stage) return false;
-    const searchable = [o.name, o.fullName, o.city, o.country, o.type, o.category, o.researchArea, o.fit];
-    return searchable.join(' ').toLowerCase().includes(query);
+    const searchable = [o.name, o.fullName, o.host, o.city, o.country, o.type, o.category, o.researchArea, o.fit];
+    return searchText(searchable.join(' ')).includes(query);
   }));
   const inCategory = matches.filter(o => !selectedCategory || o.category === selectedCategory);
   const shortlisted = inCategory.filter(o => entry(o).shortlisted);
@@ -178,7 +203,7 @@ function updateList() {
   $('#empty').hidden = visible.length > 0;
 }
 function setupCategories() {
-  const preferred = ['Research internships', 'Summer schools'];
+  const preferred = ['Research visits', 'Research internships', 'Summer schools', 'Research schools', 'Workshops & forums'];
   const available = new Set(catalogue.map(o => o.category));
   categories = [...preferred.filter(c => available.has(c)), ...[...available].filter(c => !preferred.includes(c)).sort()];
   const controls = $('.category-filter');
@@ -198,19 +223,19 @@ function setupCategories() {
   });
 }
 function deadlineRow(o,compact){
-  const b=button('','deadline-row',()=>openProgramme(o));b.append(el('time',dateText(o.deadline)),el('span',o.name));if(!compact)b.append(el('small',dayLine(o)));return b;
+  const b=button('','deadline-row',()=>openProgramme(o));b.append(el('time',dateText(o.deadline)),el('span',title(o)));if(!compact)b.append(el('small',dayLine(o)));return b;
 }
 function render(){
   const short=catalogue.filter(o=>entry(o).shortlisted), fixed=ordered(short.filter(o=>o.deadline));
   const today=new Date().toLocaleDateString('sv-SE');
   const upcoming=fixed.filter(o=>!terminal.includes(entry(o).status)&&(cutoffs[o.id]?Date.parse(cutoffs[o.id])>Date.now():o.deadline>=today));
   const first=upcoming[0];
-  const next=$('#next-date');next.disabled=!first;next.textContent=first?dateText(first.deadline):'—';next.onclick=first?()=>openProgramme(first):null;$('#next-name').textContent=first?first.name:'No upcoming deadlines';
+  const next=$('#next-date');next.disabled=!first;next.textContent=first?dateText(first.deadline):'—';next.onclick=first?()=>openProgramme(first):null;$('#next-name').textContent=first?title(first):'No upcoming deadlines';
   const m=state.milestone;$('#milestone-name').textContent=m.name||'Set a milestone';$('#milestone-detail').textContent=m.name?[m.date?dateText(m.date)+' '+m.date.slice(0,4):'',m.status].filter(Boolean).join(' / '):'Plan around a decision or result.';
   $('#milestone-rule').textContent=m.name?(m.status==='Awaiting response'?'Prepare now and hold later-deadline submissions until the response arrives.':'Refresh your materials with the outcome before submitting.'):'';
   $('#rail-deadlines').replaceChildren(...(upcoming.length?upcoming.slice(0,3).map(o=>deadlineRow(o,true)):[el('p','No upcoming shortlist deadlines.')]));
   const other=short.filter(o=>!o.deadline);const dr=$('#deadline-rows');dr.replaceChildren(...fixed.map(o=>deadlineRow(o,false)));if(!fixed.length)dr.append(el('p','Add a programme with a fixed deadline to your shortlist.'));
-  if(other.length){dr.append(el('h3','Host or call dependent'));other.forEach(o=>dr.append(button(o.name,'rolling',()=>openProgramme(o))));}
+  if(other.length){dr.append(el('h3','Host or call dependent'));other.forEach(o=>dr.append(button(title(o),'rolling',()=>openProgramme(o))));}
   const nodes=documents.map(([key,name,desc])=>{const l=el('label',null,'material'),i=textField('checkbox','');i.checked=!!state.materials[key];i.onchange=()=>{const value=i.checked;if(!write(s=>{s.materials[key]=value}))i.checked=!value;};const div=el('div');div.append(el('strong',name),el('small',desc,'sub'));l.append(i,div);return l;});
   $('#materials').replaceChildren(...nodes);$('#material-count').textContent=documents.filter(d=>state.materials[d[0]]).length+' / '+documents.length+' READY';
   for(const b of $$('[data-scope]'))b.setAttribute('aria-pressed',String(scope===b.dataset.scope));
@@ -222,8 +247,9 @@ function navigate(){
   for(const a of $$('nav a')){if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
 }
 async function init(){
-  const res=await fetch('./catalogue.json?v=4');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
+  const res=await fetch('./catalogue.json?v=5');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
   try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
+  setupCountries();
   setupCategories();
   stages.forEach(s=>$('#filter').add(new Option(s,s)));
   $('#filter').onchange=updateList;$('#search').oninput=updateList;

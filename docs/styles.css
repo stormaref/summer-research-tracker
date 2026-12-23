@@ -80,3 +80,26 @@ dialog{border:2px solid var(--ink);border-radius:0;background:var(--paper);color
   .index-record .due::before { content: "Apply by · "; }
   .category-filter { gap: 1px 4px; }
 }
+
+.programme .host {
+  display: block;
+  margin-top: 2px;
+  font-size: .9rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.lookup {
+  flex: 1 1 480px;
+  display: grid;
+  grid-template-columns: minmax(130px, 1fr) minmax(125px, 165px) minmax(125px, 160px);
+  gap: 8px 14px;
+}
+.lookup label { min-width: 0; }
+.lookup input, .lookup select { width: 100%; max-width: none; }
+@container (max-width: 690px) {
+  .lookup { flex-basis: 100%; }
+}
+@container (max-width: 475px) {
+  .lookup { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lookup label:first-child { grid-column: 1 / -1; }
+}
