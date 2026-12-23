@@ -34,7 +34,23 @@ function button(text, cls, action) {
 function label(text, input) { const l=el('label',text,'field'); l.append(input); return l; }
 function select(options,value) { const s=el('select'); options.forEach(v=>s.add(new Option(v,v))); s.value=value; return s; }
 function textField(type,value,max) { const i=el('input');i.type=type;i.value=value;if(max)i.maxLength=max;return i; }
-function entry(o,s=state) {return s.entries[o.id] ?? {status:'Considering',shortlisted:seed.has(o.id),notes:'',needsAction:false,nextAction:'',done:'',waitingFor:''};}
+function savedEntry(o, s=state) {
+  return s.entries[o.id] ?? {status:o.defaultStage || 'Considering',shortlisted:seed.has(o.id),notes:'',needsAction:false,nextAction:'',done:'',waitingFor:''};
+}
+function deadlineOpen(o) {
+  if (!o.deadline) return true;
+  return cutoffs[o.id] ? Date.parse(cutoffs[o.id]) > Date.now() : o.deadline >= new Date().toLocaleDateString('sv-SE');
+}
+function untouched(o, record) {
+  return ['Considering','Drafting','Preparing','Checking eligibility','Ready'].includes(record.status)
+    && !record.done.trim() && !record.waitingFor.trim() && deadlineOpen(o);
+}
+// Keep inferred flags out of storage. A bookmark or an export must not make one permanent.
+function entry(o, s=state) {
+  const saved = savedEntry(o,s);
+  if (saved.needsAction || saved.actionDismissed || !untouched(o,saved)) return saved;
+  return {...saved, needsAction:true, automatic:true};
+}
 function validate(s) {
   const object=v=>v && typeof v==='object' && !Array.isArray(v);
   const validDate=d=>typeof d==='string' && (d==='' || (/^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d+'T00:00:00Z').toISOString().startsWith(d)));
@@ -43,13 +59,14 @@ function validate(s) {
   for(const [key,v] of Object.entries(s.entries)) {
     if(!validIds.has(key)||!object(v)||!stages.includes(v.status)||typeof v.shortlisted!=='boolean'||typeof v.notes!=='string'||v.notes.length>6000) throw Error('This backup contains an invalid application entry.');
     // Backups created before the flag was added have neither of these fields.
-    const {needsAction = false, nextAction = ''} = v;
-    if(typeof needsAction !== 'boolean' || typeof nextAction !== 'string' || nextAction.length > 160)
+    const {needsAction = false, nextAction = '', actionDismissed = false} = v;
+    if(typeof actionDismissed !== 'boolean' || typeof needsAction !== 'boolean' || typeof nextAction !== 'string' || nextAction.length > 160)
       throw Error('This backup contains an invalid action flag.');
     const {done = '', waitingFor = ''} = v;
     if ([done,waitingFor].some(value => typeof value !== 'string' || value.length > 1500))
       throw Error('This backup contains invalid progress text.');
     clean.entries[key]={status:v.status,shortlisted:v.shortlisted,notes:v.notes,needsAction,nextAction,done,waitingFor};
+    if (actionDismissed && !needsAction) clean.entries[key].actionDismissed=true;
   }
   for(const [key,ready] of Object.entries(s.materials)) {
     if(!documents.some(d=>d[0]===key)||typeof ready!=='boolean') throw Error('This backup contains an invalid material.');
@@ -84,12 +101,12 @@ function openProgramme(o) {
   body.append(el('p',locationText(o)+' / '+o.label,'record-meta'));
   const facts=el('dl',null,'facts');
   for(const [k,v] of [['Category',o.category],['Research area',o.researchArea],['Listing',o.sourceGroup],['Apply by',dayLine(o)],['Duration',o.duration],['Visit window',o.period]]){facts.append(el('dt',k),el('dd',v));}body.append(facts);
-  const initial=entry(o), f=el('form'), stage=select(stages,initial.status), shortlist=textField('checkbox',''), notes=el('textarea');
+  const initial=savedEntry(o), f=el('form'), stage=select(stages,initial.status), shortlist=textField('checkbox',''), notes=el('textarea');
   shortlist.checked=initial.shortlisted;notes.value=initial.notes;notes.maxLength=6000;notes.rows=3;
   const check=el('label',null,'checkline');check.append(shortlist,document.createTextNode('On my shortlist'));
   const pair=el('div',null,'pair');pair.append(label('Application stage',stage),check);
   const flag = textField('checkbox','');
-  flag.checked = initial.needsAction;
+  flag.checked = entry(o).needsAction;
   const flagLabel = el('label',null,'checkline action-check');
   flagLabel.append(flag, 'Needs action');
   const nextAction = textField('text', initial.nextAction, 160);
@@ -98,7 +115,7 @@ function openProgramme(o) {
   task.id = 'action-detail';
   task.hidden = !flag.checked;
   flag.setAttribute('aria-controls',task.id);
-  flag.onchange = () => { task.hidden = !flag.checked; };
+  const reason = el('small','Flagged automatically until you record progress. Uncheck to dismiss.');
   const submit=el('button','Save changes','solid');submit.type='submit';
   const done = el('textarea'), waitingFor = el('textarea');
   done.value = initial.done;
@@ -109,12 +126,25 @@ function openProgramme(o) {
   waitingFor.placeholder = 'Whose reply or which event is still pending?';
   for (const input of [done,waitingFor]) {input.maxLength=1500;input.rows=3;}
   notes.name='notes';
-  f.append(pair,label('Done',done),label('Waiting for',waitingFor),flagLabel,task,label('My notes',notes),submit);
+  let manual = initial.needsAction || !!initial.nextAction;
+  let dismissed = !!initial.actionDismissed;
+  const progress = () => ({status:stage.value, done:done.value.trim(), waitingFor:waitingFor.value.trim()});
+  function updateFlag() {
+    const automatic = !manual && !dismissed && untouched(o,progress());
+    flag.checked = manual || automatic;
+    reason.hidden = !automatic;
+    task.hidden = !flag.checked;
+  }
+  flag.onchange = () => { manual=flag.checked; dismissed=!flag.checked; updateFlag(); };
+  nextAction.oninput = () => { manual=!!nextAction.value.trim() || initial.needsAction; updateFlag(); };
+  stage.onchange = done.oninput = waitingFor.oninput = updateFlag;
+  updateFlag();
+  f.append(pair,label('Done',done),label('Waiting for',waitingFor),flagLabel,reason,task,label('My notes',notes),submit);
   f.onsubmit=e=>{e.preventDefault();if(write(s=>{
-    if(JSON.stringify(entry(o,s))!==JSON.stringify(initial))throw Error('This programme changed in another tab. Reopen it first.');
-    s.entries[o.id]={status:stage.value,shortlisted:shortlist.checked,notes:notes.value,
-      needsAction:flag.checked,nextAction:flag.checked ? nextAction.value.trim() : '',
-      done:done.value.trim(),waitingFor:waitingFor.value.trim()};
+    if(JSON.stringify(savedEntry(o,s))!==JSON.stringify(initial))throw Error('This programme changed in another tab. Reopen it first.');
+    s.entries[o.id]={...progress(),shortlisted:shortlist.checked,notes:notes.value,
+      needsAction:manual,nextAction:manual ? nextAction.value.trim() : ''};
+    if (dismissed && untouched(o,progress())) s.entries[o.id].actionDismissed=true;
   })){dialog.close();notify('Application saved.')}};
   body.append(f);section('Research fit',o.fit);section('Funding and accommodation',o.funding);section('Eligibility',o.eligibility);section('Call timing',o.timing);section('Programme guidance',o.action);
   const links=el('div',null,'sources');o.links.forEach(l=>links.append(linkTo(l.url,l.label)));body.append(links);
@@ -163,7 +193,7 @@ function indexRow(o) {
     programme.append(summary);
   }
   if (current.needsAction) {
-    const action = button(current.nextAction || 'Needs action', 'action-flag', () => openProgramme(o));
+    const action = button(current.nextAction || (current.automatic ? 'Review opportunity' : 'Needs action'), 'action-flag', () => openProgramme(o));
     action.setAttribute('aria-label', 'Needs action for ' + title(o) + (current.nextAction ? '. ' + current.nextAction : ''));
     programme.append(action);
   }
@@ -173,14 +203,16 @@ function indexRow(o) {
   const deadline = el('td', dateText(o.deadline), 'due');
   const bookmark = el('td', null, 'bookmark-cell');
   const star = button(current.shortlisted ? '★' : '☆', 'star', () => write(s => {
-    const latest = entry(o, s);
+    const latest = savedEntry(o, s);
     s.entries[o.id] = {...latest, shortlisted: !latest.shortlisted};
   }));
   star.setAttribute('aria-label', current.shortlisted ? 'Remove ' + title(o) + ' from shortlist' : 'Shortlist ' + title(o));
   star.setAttribute('aria-pressed', String(current.shortlisted));
   bookmark.append(star);
   if (view === 'progress') {
-    const done = el('td', current.done || 'No activity recorded.', 'progress-done');
+    const missing = current.automatic ? 'Not started in this browser.' :
+      current.actionDismissed ? 'Review dismissed.' : 'No progress details saved here.';
+    const done = el('td', current.done.trim() || missing, 'progress-done');
     const waitingFor = el('td', current.waitingFor || 'No wait recorded.', 'progress-wait');
     row.append(programme,done,waitingFor,bookmark);
   } else row.append(programme, research, stage, deadline, bookmark);
@@ -227,7 +259,7 @@ function updateList() {
     if (stage === 'Remaining') {
       if (terminal.includes(current) || ['Contacted', 'Part I submitted'].includes(current)) return false;
     } else if (stage !== 'All stages' && current !== stage) return false;
-    const searchable = [o.name, o.fullName, o.host, o.city, o.country, o.type, o.category, o.researchArea, o.fit, record.done, record.waitingFor, record.nextAction];
+    const searchable = [o.sourceGroup, o.name, o.fullName, o.host, o.city, o.country, o.type, o.category, o.researchArea, o.fit, record.done, record.waitingFor, record.nextAction];
     return searchText(searchable.join(' ')).includes(query);
   }));
   const inCategory = matches.filter(o => !selectedCategory || o.category === selectedCategory);
@@ -287,8 +319,12 @@ function deadlineRow(o,compact){
 }
 function render(){
   const short=catalogue.filter(o=>entry(o).shortlisted), fixed=ordered(short.filter(o=>o.deadline));
-  const today=new Date().toLocaleDateString('sv-SE');
-  const upcoming=fixed.filter(o=>!terminal.includes(entry(o).status)&&(cutoffs[o.id]?Date.parse(cutoffs[o.id])>Date.now():o.deadline>=today));
+  const upcoming=fixed.filter(o=>!terminal.includes(entry(o).status)&&deadlineOpen(o));
+  const missing = catalogue.filter(o => !state.entries[o.id]?.done.trim() && !state.entries[o.id]?.waitingFor.trim()).length;
+  $('#workspace-info').hidden = missing === 0;
+  $('#workspace-coverage').textContent = missing === catalogue.length
+    ? 'No progress saved in this browser.'
+    : missing + (missing === 1 ? ' record has' : ' records have') + ' no progress details in this browser.';
   const first=upcoming[0];
   const next=$('#next-date');next.disabled=!first;next.textContent=first?dateText(first.deadline):'—';next.onclick=first?()=>openProgramme(first):null;$('#next-name').textContent=first?title(first):'No upcoming deadlines';
   const m=state.milestone;$('#milestone-name').textContent=m.name||'Set a milestone';$('#milestone-detail').textContent=m.name?[m.date?dateText(m.date)+' '+m.date.slice(0,4):'',m.status].filter(Boolean).join(' / '):'Plan around a decision or result.';
@@ -315,7 +351,7 @@ function navigate(){
   for(const a of $$('nav a')){if(a.hash==='#'+view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
 }
 async function init(){
-  const res=await fetch('./catalogue.json?v=6');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
+  const res=await fetch('./catalogue.json?v=7');if(!res.ok)throw Error('Could not load the catalogue.');catalogue=await res.json();validIds=new Set(catalogue.map(o=>o.id));
   try {state=read()}catch{$('#load-error').textContent='Browser storage is unavailable or the saved workspace could not be read. Open Workspace to restore a backup.';$('#load-error').hidden=false;}
   setupCountries();
   setupActionFilter();
@@ -325,7 +361,10 @@ async function init(){
   const stage = new URL(location.href).searchParams.get('stage');
   filter.value = (stage === 'Remaining' || stages.includes(stage)) ? stage : 'All stages';
   filter.onchange = () => setFilterParam('stage', filter.value === 'All stages' ? '' : filter.value);
-  $('#search').oninput = updateList;
+  const query = new URL(location.href).searchParams.get('q');
+  if (query) $('#search').value = query;
+  $('#search').oninput = () => setFilterParam('q','');
+  $('#restore-workspace').onclick = workspace;
   for(const b of $$('[data-scope]'))b.onclick=()=>{scope=b.dataset.scope;render()};
   $('#workspace-open').onclick=workspace;$('#milestone-open').onclick=editMilestone;$('#dialog-close').onclick=()=>dialog.close();
   dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}};

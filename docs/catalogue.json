@@ -791,7 +791,8 @@
     ],
     "eligibility": "For doctoral students at eligible overseas institutions with home and host support.",
     "category": "Research visits",
-    "researchArea": "Theoretical and reliable machine learning"
+    "researchArea": "Theoretical and reliable machine learning",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W03",
@@ -847,7 +848,8 @@
     ],
     "eligibility": "Previous calls accepted foreign PhD students. Check the new call for eligibility.",
     "category": "Research internships",
-    "researchArea": "High-performance computing, scientific computing, AI"
+    "researchArea": "High-performance computing, scientific computing, AI",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W05",
@@ -877,7 +879,8 @@
     ],
     "eligibility": "Previous editions accepted adult applicants worldwide. Check the 2027 call.",
     "category": "Summer schools",
-    "researchArea": "General and theoretical machine learning"
+    "researchArea": "General and theoretical machine learning",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W06",
@@ -903,7 +906,8 @@
     ],
     "eligibility": "The detailed event call will specify eligibility and support.",
     "category": "Workshops & forums",
-    "researchArea": "High-dimensional statistics, inference, ML theory"
+    "researchArea": "High-dimensional statistics, inference, ML theory",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W07",
@@ -929,7 +933,8 @@
     ],
     "eligibility": "The school’s detailed call will specify attendance and funding rules.",
     "category": "Summer schools",
-    "researchArea": "Scientific machine learning, surrogate modelling"
+    "researchArea": "Scientific machine learning, surrogate modelling",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W08",
@@ -955,7 +960,8 @@
     ],
     "eligibility": "The detailed event call will specify eligibility and support.",
     "category": "Workshops & forums",
-    "researchArea": "Efficient AI, resource-constrained learning"
+    "researchArea": "Efficient AI, resource-constrained learning",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W09",
@@ -985,7 +991,8 @@
     ],
     "eligibility": "Check the dedicated school call for graduate eligibility and support.",
     "category": "Research schools",
-    "researchArea": "Statistical physics of learning and inference"
+    "researchArea": "Statistical physics of learning and inference",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "W10",
@@ -1015,7 +1022,8 @@
     ],
     "eligibility": "Check the dedicated school call for graduate eligibility and support.",
     "category": "Research schools",
-    "researchArea": "Scientific machine learning, physics"
+    "researchArea": "Scientific machine learning, physics",
+    "defaultStage": "Monitoring opening"
   },
   {
     "id": "V01",
@@ -2445,6 +2453,344 @@
       {
         "url": "https://study.unimelb.edu.au/how-to-apply/international-exchange-and-study-abroad/research-program",
         "label": "Research visit rules and fees"
+      }
+    ]
+  },
+  {
+    "id": "V34",
+    "host": "Jae-Gil Lee",
+    "name": "KAIST",
+    "city": "Daejeon",
+    "country": "South Korea",
+    "label": "Data Mining Lab · Visiting Student Researcher",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Data quality, robust learning and generalization",
+    "fullName": "KAIST · Jae-Gil Lee · Data Mining Lab · Visiting Student Researcher",
+    "fit": "SELFIE revisits labels during training. Compare that history with agreement across test-time image transformations. When do both methods mistakenly reject rare, correctly labelled images?",
+    "duration": "Three months proposed, up to one year possible",
+    "period": "1 July 2027 start",
+    "deadline": "2027-04-20",
+    "timing": "The published annual schedule pairs the July start with 20 April. Obtain lab approval first and check the current cycle.",
+    "funding": "The VSR route does not guarantee support. Check fees, housing, lab funding and any restrictions with the international office.",
+    "eligibility": "Overseas enrolment and host approval are required. Ask about the graduate study, GPA and English requirements and any additional review.",
+    "action": "Use the lab’s internship instructions and obtain formal host approval for the VSR route before submitting to KAIST.",
+    "links": [
+      {
+        "label": "Lab instructions",
+        "url": "https://www.kaistdmlab.org/"
+      },
+      {
+        "label": "SELFIE and related work",
+        "url": "https://www.kaistdmlab.org/research"
+      },
+      {
+        "label": "Host profile",
+        "url": "https://www.kaistdmlab.org/jaegil"
+      },
+      {
+        "label": "VSR rules and calendar",
+        "url": "https://io.kaist.ac.kr/menu/io.do?mguid=D4CD2D0A-21E5-E511-940C-2C44FD7DF8B9"
+      }
+    ]
+  },
+  {
+    "id": "V35",
+    "host": "Wieland Brendel",
+    "name": "ELLIS Institute Tübingen",
+    "city": "Tübingen",
+    "country": "Germany",
+    "label": "Robust Machine Learning · Institute internship",
+    "type": "Research internship",
+    "category": "Research internships",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Vision, robustness and visual representations",
+    "fullName": "ELLIS Institute Tübingen · Wieland Brendel · Robust Machine Learning · Institute internship",
+    "fit": "If a classifier agrees across many views, does it recognize the object or rely on the same background in every view? Test the difference by changing the background while preserving the object.",
+    "duration": "Negotiable",
+    "period": "Summer 2027 proposed",
+    "deadline": "",
+    "timing": "The institute lists Brendel as an internship supervisor. Confirm the form is still accepting applications for the requested dates.",
+    "funding": "Financial terms are not published on the internship listing. Ask about pay, travel and housing.",
+    "eligibility": "Check doctoral eligibility and possible length in the institute form before preparing a full application.",
+    "action": "Use the internship form linked by ELLIS. Include preferred start and duration in the motivation letter.",
+    "links": [
+      {
+        "label": "Internship and application form",
+        "url": "https://tue.ellis.eu/jobs/internships"
+      },
+      {
+        "label": "Robust Machine Learning",
+        "url": "https://tue.ellis.eu/rml/en/people/wbrendel"
+      }
+    ]
+  },
+  {
+    "id": "V36",
+    "host": "Dan Alistarh",
+    "name": "Institute of Science and Technology Austria",
+    "city": "Klosterneuburg",
+    "country": "Austria",
+    "label": "Scalable machine learning · Visiting PhD",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Optimization, efficient inference and model compression",
+    "fullName": "Institute of Science and Technology Austria · Dan Alistarh · Scalable machine learning · Visiting PhD",
+    "fit": "How much computation does a model need to decide that a particular image needs review? Compare adaptive evaluation with a fixed budget of augmented views, including the error rate for rare classes.",
+    "duration": "2–12 months",
+    "period": "June–August 2027 proposed",
+    "deadline": "",
+    "timing": "ISTA asks for at least three months of lead time. Check the lab for current capacity.",
+    "funding": "Terms for visiting PhD students are individual. Ask whether a paid appointment is possible and whether the group can support travel. Standard institutional travel support is unavailable.",
+    "eligibility": "ISTA accepts inquiries from enrolled doctoral students. Check employment and other funding conditions before accepting.",
+    "action": "Follow the lab instructions and ISTA email format. Include dates, background, motivation and a PDF CV. Copy the address required by ISTA.",
+    "links": [
+      {
+        "label": "Group",
+        "url": "https://ist.ac.at/en/research/alistarh-group/"
+      },
+      {
+        "label": "Lab openings",
+        "url": "https://daslab.pages.ist.ac.at/"
+      },
+      {
+        "label": "PhD visits and email rules",
+        "url": "https://phd.ist.ac.at/scientific-internships/"
+      }
+    ]
+  },
+  {
+    "id": "V37",
+    "host": "Vikas Garg",
+    "name": "Aalto University",
+    "city": "Espoo",
+    "country": "Finland",
+    "label": "QuML · AScI visiting doctoral researcher",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Learning under resource constraints, uncertainty and optimization",
+    "fullName": "Aalto University · Vikas Garg · QuML · AScI visiting doctoral researcher",
+    "fit": "Can a learning algorithm allocate a limited budget of extra evaluations to ambiguous inputs without neglecting rare features? A small vision study could test the trade-off between accuracy and compute.",
+    "duration": "One week to two months",
+    "period": "June–July 2027 proposed",
+    "deadline": "",
+    "timing": "The local host applies. Funding decisions are monthly except June and July. Submit a budget well before summer.",
+    "funding": "AScI can support travel and accommodation if selected. Check food, other expenses and the timing of payments with the host.",
+    "eligibility": "International doctoral students need a host at Aalto’s School of Science. This route is separate from the summer research job.",
+    "action": "Approach the group with a short plan and ask whether the host could request AScI support for two months.",
+    "links": [
+      {
+        "label": "Group and email",
+        "url": "https://quml.aalto.fi/author/vikas-garg/"
+      },
+      {
+        "label": "Department",
+        "url": "https://research.aalto.fi/en/persons/vikas-garg/"
+      },
+      {
+        "label": "Visiting doctoral funding",
+        "url": "https://www.aalto.fi/en/aalto-university-science-institute-asci/visiting-scientist-programmes"
+      }
+    ]
+  },
+  {
+    "id": "V38",
+    "host": "Johan Suykens",
+    "name": "KU Leuven",
+    "city": "Leuven",
+    "country": "Belgium",
+    "label": "STADIUS · Short research visit",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Learning dynamics, regularization and kernel methods",
+    "fullName": "KU Leuven · Johan Suykens · STADIUS · Short research visit",
+    "fit": "Co-teaching with compression regularization offers a way to study which examples survive filtering. Compare its selection patterns with augmentation agreement as the representation changes.",
+    "duration": "Up to 90 days on the visiting scholar route",
+    "period": "Summer 2027 proposed",
+    "deadline": "",
+    "timing": "A supervisor initiates the invitation. Ask which status applies to an enrolled doctoral student before choosing dates.",
+    "funding": "The visiting scholar route carries a registration fee and does not provide employment. Ask whether a grant can cover costs.",
+    "eligibility": "Confirm visiting scholar or visiting doctoral status with KU Leuven. A 90-day limit applies to the former.",
+    "action": "Ask about host support and travel funding for a visit of 12 weeks or less.",
+    "links": [
+      {
+        "label": "Faculty and projects",
+        "url": "https://www.kuleuven.be/wieiswie/en/person/00015385"
+      },
+      {
+        "label": "Lab profile",
+        "url": "https://esat.kuleuven.be/stadius/stadiusincludes/person.php?id=16"
+      },
+      {
+        "label": "Visiting scholar procedure",
+        "url": "https://www.kuleuven.be/english/study/apply/application-instructions/application-instructions-visiting-scholars"
+      }
+    ]
+  },
+  {
+    "id": "V39",
+    "host": "Filipe Rodrigues",
+    "name": "Technical University of Denmark",
+    "city": "Kongens Lyngby",
+    "country": "Denmark",
+    "label": "DTU Management · Guest PhD",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Probabilistic machine learning, crowdsourcing and uncertainty",
+    "fullName": "Technical University of Denmark · Filipe Rodrigues · DTU Management · Guest PhD",
+    "fit": "Can disagreement between annotators predict which decisions benefit from another image view? Compare asking for a new label with evaluating a second view when both have a cost.",
+    "duration": "Three months proposed",
+    "period": "Summer 2027 proposed",
+    "deadline": "",
+    "timing": "No specific project opening identified. Confirm the host department’s procedure.",
+    "funding": "No funding offer identified. Establish whether a project can pay for travel and living costs.",
+    "eligibility": "Discuss guest PhD status and access to a project with the host department.",
+    "action": "Contact the researcher about a guest project and its funding before arranging a stay.",
+    "links": [
+      {
+        "label": "Faculty profile",
+        "url": "https://orbit.dtu.dk/en/persons/filipe-rodrigues/"
+      },
+      {
+        "label": "DTU guest researchers",
+        "url": "https://www.dtu.dk/english/about/job-and-career/guests-and-visiting-researchers"
+      }
+    ]
+  },
+  {
+    "id": "V40",
+    "host": "Roberto M. Cesar Jr.",
+    "name": "University of São Paulo",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "label": "IME · Graduate research placement",
+    "type": "Visiting PhD research",
+    "category": "Research visits",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Visual pattern recognition, image analysis and scientific data",
+    "fullName": "University of São Paulo · Roberto M. Cesar Jr. · IME · Graduate research placement",
+    "fit": "Do small changes in image acquisition explain apparent annotation errors? A host dataset could help separate acquisition effects from uncommon but meaningful visual patterns.",
+    "duration": "Three months proposed",
+    "period": "Summer 2027 proposed",
+    "deadline": "",
+    "timing": "Start with the host and check the specific graduate programme’s lead time and nomination rules.",
+    "funding": "A research placement is an academic route. Confirm separately whether a project or mobility grant covers travel and living costs.",
+    "eligibility": "Master’s and PhD students can pursue a research placement under an accredited supervisor. Confirm eligibility with the institute.",
+    "action": "Ask whether a vision project has visitor capacity and financial support, then coordinate with the graduate programme.",
+    "links": [
+      {
+        "label": "Faculty profile",
+        "url": "https://users.ime.usp.br/~cesar/"
+      },
+      {
+        "label": "USP graduate research placement",
+        "url": "https://internationaloffice.usp.br/en/index.php/admissions/studentexchange/exchange-graduate/graduate-research/"
+      }
+    ]
+  },
+  {
+    "id": "V41",
+    "host": "David Krueger",
+    "name": "Mila · Université de Montréal",
+    "city": "Montréal",
+    "country": "Canada",
+    "label": "Mila · Research internship",
+    "type": "Research internship",
+    "category": "Research internships",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Generalization, memorization, robustness and AI safety",
+    "fullName": "Mila · Université de Montréal · David Krueger · Mila · Research internship",
+    "fit": "If a network learns an unusual feature late, how can we tell whether it has memorized an example or learned a rule that transfers to new data? Test on held-out groups.",
+    "duration": "Three months proposed, up to 12 months under Mila rules",
+    "period": "Summer 2027 proposed",
+    "deadline": "",
+    "timing": "Mila accepts research internship applications throughout the year. Allow time for the host university to register the visitor.",
+    "funding": "Funding and supervisor availability need confirmation. The faculty directory is not an offer.",
+    "eligibility": "Current graduate students may apply through MyMila. Verify that this professor is available for supervision.",
+    "action": "Check the supervisor list in the existing MyMila application and ask about support if matched.",
+    "links": [
+      {
+        "label": "Faculty profile",
+        "url": "https://mila.quebec/en/directory/david-scott-krueger"
+      },
+      {
+        "label": "Mila internship route",
+        "url": "https://mila.quebec/en/prospective-students/research-internships"
+      }
+    ]
+  },
+  {
+    "id": "V42",
+    "host": "Mariya Toneva",
+    "name": "Max Planck Institute for Software Systems",
+    "city": "Saarbrücken",
+    "country": "Germany",
+    "label": "BrAIN · MPI Computer Science internships",
+    "type": "Research internship",
+    "category": "Research internships",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Representation learning, neural language models and forgetting",
+    "fullName": "Max Planck Institute for Software Systems · Mariya Toneva · BrAIN · MPI Computer Science internships",
+    "fit": "Can a model forget individual examples while retaining a generalizable representation? Compare patterns of forgetting across layers and test whether the learned representation still transfers.",
+    "duration": "About 12 weeks proposed",
+    "period": "September–December 2027 alternative",
+    "deadline": "",
+    "timing": "The November 1 deadline for summer 2027 has passed. Starts from September are reviewed on a rolling basis, preferably at least five months ahead.",
+    "funding": "The central internship covers a stipend, housing and round-trip travel for selected interns.",
+    "eligibility": "Doctoral students can apply through the central Max Planck Computer Science internship. Group matching is separate from initial admission.",
+    "action": "Follow BrAIN’s instructions for expressing interest to the PI. Use the existing central application if already filed.",
+    "links": [
+      {
+        "label": "BrAIN contact instructions",
+        "url": "https://mtoneva.com/group.html"
+      },
+      {
+        "label": "Group leader",
+        "url": "https://mtoneva.com/"
+      },
+      {
+        "label": "Funded central programme",
+        "url": "https://www.cis.mpg.de/internships/"
+      }
+    ]
+  },
+  {
+    "id": "V43",
+    "host": "Chih-Yang Lin",
+    "name": "National Central University",
+    "city": "Taoyuan",
+    "country": "Taiwan",
+    "label": "Computer Vision and Interactive Technology · IIPP",
+    "type": "Research internship",
+    "category": "Research internships",
+    "sourceGroup": "Worldwide hosts · December 2026",
+    "researchArea": "Computer vision, recognition and robotics",
+    "fullName": "National Central University · Chih-Yang Lin · Computer Vision and Interactive Technology · IIPP",
+    "fit": "For the same object seen from different viewpoints, test when a model’s confidence reflects a viewpoint change and when it indicates an incorrect label.",
+    "duration": "60–90 days",
+    "period": "Summer 2027 proposed",
+    "deadline": "2027-02-19",
+    "timing": "Open Matching account application by 15 February. Complete matching and host consent by 19 February 2027. Confirm the mentor has a current project.",
+    "funding": "IIPP lists NT$1,000 per day. The first payment can take 30 working days. Interns cover airfare, accommodation and other costs.",
+    "eligibility": "The lab lists master’s and PhD students. Confirm English evidence, project availability and programme approval.",
+    "action": "Use the existing IIPP Open Matching account to check the mentor listing and secure host consent.",
+    "links": [
+      {
+        "label": "IIPP mentor profile",
+        "url": "https://iipp.stpi.niar.org.tw/mentor/1275"
+      },
+      {
+        "label": "IIPP rules",
+        "url": "https://iipp.stpi.niar.org.tw/program"
+      },
+      {
+        "label": "Calendar and funding",
+        "url": "https://iipp.stpi.niar.org.tw/faq"
       }
     ]
   }
